@@ -28,3 +28,10 @@ export function pilulas(total, feitos, atual) {
 export function vaso() {
   return '<svg viewBox="0 0 40 44" width="30" height="34"><path d="M20 24V14" stroke="#2f8f86" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M20 16c-7 0-9-5-9-8 6 0 9 3 9 8z" fill="#66bf98"/><path d="M20 16c1-6 5-8 10-8 0 5-4 8-10 8z" fill="#2f8f86"/><path d="M9 24h22l-3 17H12z" fill="#c9705f" stroke="#6b2f2b" stroke-width="2"/><rect x="7" y="21" width="26" height="6" rx="2" fill="#c9705f" stroke="#6b2f2b" stroke-width="2"/></svg>';
 }
+
+export function respelada(t) {
+  return String(t)
+    .split(' ')
+    .map((w) => w.split('-').map((sil) => (sil && sil === sil.toUpperCase() && sil !== sil.toLowerCase() ? `<b>${esc(sil.toLowerCase())}</b>` : esc(sil))).join('<i>·</i>'))
+    .join(' ');
+}

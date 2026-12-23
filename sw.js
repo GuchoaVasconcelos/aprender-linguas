@@ -1,4 +1,4 @@
-const CACHE = 'pepin-v4';
+const CACHE = 'pepin-v5';
 const ARQUIVOS = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'src/app.js', 'src/conta.js', 'src/fala.js', 'src/indexar.js', 'src/lojas.js', 'src/match.js', 'src/review.js', 'src/store.js', 'src/telas-inicio.js', 'src/telas-pratica.js', 'src/ui.js',

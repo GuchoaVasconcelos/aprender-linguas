@@ -8,49 +8,65 @@
      "id": "bonjour",
      "fr": "bonjour",
      "ipa": "bɔ̃.ʒuʁ",
-     "pt": "bom dia · olá"
+     "pt": "bom dia · olá",
+     "res": "bõ-JUR",
+     "dica": "No “on”, o ar sai pelo nariz."
     },
     {
      "id": "bonsoir",
      "fr": "bonsoir",
      "ipa": "bɔ̃.swaʁ",
-     "pt": "boa noite"
+     "pt": "boa noite",
+     "res": "bõ-SUAR",
+     "dica": "No “on”, o ar sai pelo nariz; o “oir” soa “uar”."
     },
     {
      "id": "salut",
      "fr": "salut",
      "ipa": "sa.ly",
-     "pt": "oi · tchau (informal)"
+     "pt": "oi · tchau (informal)",
+     "res": "sa-LU",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "au-revoir",
      "fr": "au revoir",
      "ipa": "o ʁə.vwaʁ",
-     "pt": "tchau"
+     "pt": "tchau",
+     "res": "ô rê-VUAR",
+     "dica": "O “r” fica no fundo da garganta; termine com “vuar”, não “voar”."
     },
     {
      "id": "a-demain",
      "fr": "à demain",
      "ipa": "a də.mɛ̃",
-     "pt": "até amanhã"
+     "pt": "até amanhã",
+     "res": "a dê-MẼ",
+     "dica": "O “ain” é nasal: “mẽ”, sem “n” no fim."
     },
     {
      "id": "merci",
      "fr": "merci",
      "ipa": "mɛʁ.si",
-     "pt": "obrigado"
+     "pt": "obrigado",
+     "res": "mér-SI",
+     "dica": "O “r” é suave, no fundo da garganta; a força vai no “si”."
     },
     {
      "id": "de-rien",
      "fr": "de rien",
      "ipa": "də ʁjɛ̃",
-     "pt": "de nada"
+     "pt": "de nada",
+     "res": "dê RIẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "sil-vous-plait",
      "fr": "s'il vous plaît",
      "ipa": "sil vu plɛ",
-     "pt": "por favor"
+     "pt": "por favor",
+     "res": "sil vu PLÉ",
+     "dica": "Termine firme no “plé”; o “s” de “vous” fica mudo."
     }
    ]
   },
@@ -62,49 +78,65 @@
      "id": "oui",
      "fr": "oui",
      "ipa": "wi",
-     "pt": "sim"
+     "pt": "sim",
+     "res": "UI",
+     "dica": "Soa como “uí”, numa sílaba só."
     },
     {
      "id": "non",
      "fr": "non",
      "ipa": "nɔ̃",
-     "pt": "não"
+     "pt": "não",
+     "res": "NÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "pardon",
      "fr": "pardon",
      "ipa": "paʁ.dɔ̃",
-     "pt": "desculpe"
+     "pt": "desculpe",
+     "res": "par-DÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "excusez-moi",
      "fr": "excusez-moi",
      "ipa": "ɛk.sky.ze mwa",
-     "pt": "com licença"
+     "pt": "com licença",
+     "res": "éc-scu-zê MUA",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "je-mappelle",
      "fr": "je m'appelle",
      "ipa": "ʒə ma.pɛl",
-     "pt": "meu nome é"
+     "pt": "meu nome é",
+     "res": "jê ma-PÉL",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "comment-allez-vous",
      "fr": "comment allez-vous ?",
      "ipa": "kɔ.mɑ̃ ta.le vu",
-     "pt": "como vai o senhor?"
+     "pt": "como vai o senhor?",
+     "res": "có-mã ta-lê VU",
+     "dica": "Ligue “comment” com “allez”: “có-mã-ta-lê-vu”."
     },
     {
      "id": "tres-bien",
      "fr": "très bien",
      "ipa": "tʁɛ bjɛ̃",
-     "pt": "muito bem"
+     "pt": "muito bem",
+     "res": "tré BIẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "je-ne-comprends-pas",
      "fr": "je ne comprends pas",
      "ipa": "ʒə nə kɔ̃.pʁɑ̃ pa",
-     "pt": "não entendo"
+     "pt": "não entendo",
+     "res": "jê nê cõ-prã PA",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     }
    ]
   },
@@ -116,37 +148,49 @@
      "id": "je-voudrais",
      "fr": "je voudrais",
      "ipa": "ʒə vu.dʁɛ",
-     "pt": "eu queria"
+     "pt": "eu queria",
+     "res": "jê vu-DRÉ",
+     "dica": "A letra final “s” não se pronuncia."
     },
     {
      "id": "un-croissant",
      "fr": "un croissant",
      "ipa": "œ̃ kʁwa.sɑ̃",
-     "pt": "um croissant"
+     "pt": "um croissant",
+     "res": "ũ crua-SÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "une-baguette",
      "fr": "une baguette",
      "ipa": "yn ba.ɡɛt",
-     "pt": "uma baguete"
+     "pt": "uma baguete",
+     "res": "un ba-GUÉT",
+     "dica": "Diga o “u” francês (lábios em bico) e pronuncie o “t” final."
     },
     {
      "id": "un-cafe",
      "fr": "un café",
      "ipa": "œ̃ ka.fe",
-     "pt": "um café"
+     "pt": "um café",
+     "res": "ũ ca-FÊ",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "combien",
      "fr": "combien ?",
      "ipa": "kɔ̃.bjɛ̃",
-     "pt": "quanto?"
+     "pt": "quanto?",
+     "res": "cõ-BIẼ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "laddition",
      "fr": "l'addition",
      "ipa": "la.di.sjɔ̃",
-     "pt": "a conta"
+     "pt": "a conta",
+     "res": "la-di-SIÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     }
    ]
   },
@@ -158,73 +202,97 @@
      "id": "un",
      "fr": "un",
      "ipa": "œ̃",
-     "pt": "um"
+     "pt": "um",
+     "res": "Ũ",
+     "dica": "Nasal: um “ẽ” com os lábios arredondados, sem “n” no fim."
     },
     {
      "id": "deux",
      "fr": "deux",
      "ipa": "dø",
-     "pt": "dois"
+     "pt": "dois",
+     "res": "DÊ",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     },
     {
      "id": "trois",
      "fr": "trois",
      "ipa": "tʁwa",
-     "pt": "três"
+     "pt": "três",
+     "res": "TRUA",
+     "dica": "Soa “trua”; o “s” final fica mudo."
     },
     {
      "id": "quatre",
      "fr": "quatre",
      "ipa": "katʁ",
-     "pt": "quatro"
+     "pt": "quatro",
+     "res": "CATR",
+     "dica": "No fim, o “r” quase some: só um raspar leve na garganta."
     },
     {
      "id": "cinq",
      "fr": "cinq",
      "ipa": "sɛ̃k",
-     "pt": "cinco"
+     "pt": "cinco",
+     "res": "SẼC",
+     "dica": "Aqui o “q” final se pronuncia: “sẽk”."
     },
     {
      "id": "six",
      "fr": "six",
      "ipa": "sis",
-     "pt": "seis"
+     "pt": "seis",
+     "res": "SIS",
+     "dica": "Sozinho, o “x” soa “s”: “sis”."
     },
     {
      "id": "sept",
      "fr": "sept",
      "ipa": "sɛt",
-     "pt": "sete"
+     "pt": "sete",
+     "res": "SÉT",
+     "dica": "O “p” é mudo: “sét”."
     },
     {
      "id": "huit",
      "fr": "huit",
      "ipa": "ɥit",
-     "pt": "oito"
+     "pt": "oito",
+     "res": "UIT",
+     "dica": "Do “u” francês (lábios em bico) deslize rápido para “it”."
     },
     {
      "id": "neuf",
      "fr": "neuf",
      "ipa": "nœf",
-     "pt": "nove"
+     "pt": "nove",
+     "res": "NÉF",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     },
     {
      "id": "dix",
      "fr": "dix",
      "ipa": "dis",
-     "pt": "dez"
+     "pt": "dez",
+     "res": "DIS",
+     "dica": "Sozinho, o “x” soa “s”: “dis”."
     },
     {
      "id": "vingt",
      "fr": "vingt",
      "ipa": "vɛ̃",
-     "pt": "vinte"
+     "pt": "vinte",
+     "res": "VẼ",
+     "dica": "O “gt” fica mudo: só “vẽ”, nasal."
     },
     {
      "id": "cent",
      "fr": "cent",
      "ipa": "sɑ̃",
-     "pt": "cem"
+     "pt": "cem",
+     "res": "SÃ",
+     "dica": "Nasal aberto “sã”; o “t” final fica mudo."
     }
    ]
   },
@@ -236,79 +304,105 @@
      "id": "je",
      "fr": "je",
      "ipa": "ʒə",
-     "pt": "eu"
+     "pt": "eu",
+     "res": "JÊ",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "tu",
      "fr": "tu",
      "ipa": "ty",
-     "pt": "você (informal)"
+     "pt": "você (informal)",
+     "res": "TU",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "vous",
      "fr": "vous",
      "ipa": "vu",
-     "pt": "o senhor · vocês"
+     "pt": "o senhor · vocês",
+     "res": "VU",
+     "dica": "A letra final “s” não se pronuncia."
     },
     {
      "id": "il",
      "fr": "il",
      "ipa": "il",
-     "pt": "ele"
+     "pt": "ele",
+     "res": "IL",
+     "dica": "Uma sílaba só: curta e firme."
     },
     {
      "id": "elle",
      "fr": "elle",
      "ipa": "ɛl",
-     "pt": "ela"
+     "pt": "ela",
+     "res": "ÉL",
+     "dica": "Uma sílaba só: curta e firme."
     },
     {
      "id": "nous",
      "fr": "nous",
      "ipa": "nu",
-     "pt": "nós"
+     "pt": "nós",
+     "res": "NU",
+     "dica": "A letra final “s” não se pronuncia."
     },
     {
      "id": "un-homme",
      "fr": "un homme",
      "ipa": "œ̃ nɔm",
-     "pt": "um homem"
+     "pt": "um homem",
+     "res": "ũ NÓM",
+     "dica": "O “h” é mudo; ligue: “ũ-nóm”."
     },
     {
      "id": "une-femme",
      "fr": "une femme",
      "ipa": "yn fam",
-     "pt": "uma mulher"
+     "pt": "uma mulher",
+     "res": "un FAM",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "un-ami",
      "fr": "un ami",
      "ipa": "œ̃ na.mi",
-     "pt": "um amigo"
+     "pt": "um amigo",
+     "res": "ũ na-MI",
+     "dica": "Ligue: o “n” de “un” pula para “ami”: “ũ-na-mi”."
     },
     {
      "id": "la-famille",
      "fr": "la famille",
      "ipa": "la fa.mij",
-     "pt": "a família"
+     "pt": "a família",
+     "res": "la fa-MI",
+     "dica": "O “lle” soa como “i”: “fa-mi”."
     },
     {
      "id": "un-enfant",
      "fr": "un enfant",
      "ipa": "œ̃ nɑ̃.fɑ̃",
-     "pt": "uma criança"
+     "pt": "uma criança",
+     "res": "ũ nã-FÃ",
+     "dica": "Ligue: “ũ-nã-fã”; os dois “an/en” são nasais."
     },
     {
      "id": "monsieur",
      "fr": "monsieur",
      "ipa": "mə.sjø",
-     "pt": "senhor"
+     "pt": "senhor",
+     "res": "mê-SIÊ",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     },
     {
      "id": "madame",
      "fr": "madame",
      "ipa": "ma.dam",
-     "pt": "senhora"
+     "pt": "senhora",
+     "res": "ma-DAM",
+     "dica": "A força vai na última sílaba: ma-DAM."
     }
    ]
   },
@@ -320,85 +414,113 @@
      "id": "une-table",
      "fr": "une table",
      "ipa": "yn tabl",
-     "pt": "uma mesa"
+     "pt": "uma mesa",
+     "res": "un TABL",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "le-menu",
      "fr": "le menu",
      "ipa": "lə mə.ny",
-     "pt": "o cardápio"
+     "pt": "o cardápio",
+     "res": "lê mê-NU",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "de-l-eau",
      "fr": "de l'eau",
      "ipa": "də lo",
-     "pt": "água"
+     "pt": "água",
+     "res": "dê LÔ",
+     "dica": "A força vai na última sílaba: dê LÔ."
     },
     {
      "id": "du-vin",
      "fr": "du vin",
      "ipa": "dy vɛ̃",
-     "pt": "vinho"
+     "pt": "vinho",
+     "res": "du VẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "du-pain",
      "fr": "du pain",
      "ipa": "dy pɛ̃",
-     "pt": "pão"
+     "pt": "pão",
+     "res": "du PẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "le-fromage",
      "fr": "le fromage",
      "ipa": "lə fʁɔ.maʒ",
-     "pt": "o queijo"
+     "pt": "o queijo",
+     "res": "lê fró-MAJ",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "le-poulet",
      "fr": "le poulet",
      "ipa": "lə pu.lɛ",
-     "pt": "o frango"
+     "pt": "o frango",
+     "res": "lê pu-LÉ",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "le-poisson",
      "fr": "le poisson",
      "ipa": "lə pwa.sɔ̃",
-     "pt": "o peixe"
+     "pt": "o peixe",
+     "res": "lê pua-SÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "la-soupe",
      "fr": "la soupe",
      "ipa": "la sup",
-     "pt": "a sopa"
+     "pt": "a sopa",
+     "res": "la SUP",
+     "dica": "A força vai na última sílaba: la SUP."
     },
     {
      "id": "la-salade",
      "fr": "la salade",
      "ipa": "la sa.lad",
-     "pt": "a salada"
+     "pt": "a salada",
+     "res": "la sa-LAD",
+     "dica": "A força vai na última sílaba: la sa-LAD."
     },
     {
      "id": "le-dessert",
      "fr": "le dessert",
      "ipa": "lə de.sɛʁ",
-     "pt": "a sobremesa"
+     "pt": "a sobremesa",
+     "res": "lê dê-SÉR",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "c-est-delicieux",
      "fr": "c'est délicieux",
      "ipa": "sɛ de.li.sjø",
-     "pt": "está delicioso"
+     "pt": "está delicioso",
+     "res": "sé dê-li-SIÊ",
+     "dica": "O “c’est” soa “sé”; o “x” final é mudo."
     },
     {
      "id": "je-suis-vegetarien",
      "fr": "je suis végétarien",
      "ipa": "ʒə sɥi ve.ʒe.ta.ʁjɛ̃",
-     "pt": "sou vegetariano"
+     "pt": "sou vegetariano",
+     "res": "jê sui vê-jê-ta-RIẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "bon-appetit",
      "fr": "bon appétit",
      "ipa": "bɔ̃ na.pe.ti",
-     "pt": "bom apetite"
+     "pt": "bom apetite",
+     "res": "bõ na-pê-TI",
+     "dica": "Ligue: “bõ-na-pê-ti”; o “t” final fica mudo."
     }
    ]
   },
@@ -410,79 +532,105 @@
      "id": "ou-est",
      "fr": "où est",
      "ipa": "u ɛ",
-     "pt": "onde fica"
+     "pt": "onde fica",
+     "res": "u É",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "la-gare",
      "fr": "la gare",
      "ipa": "la ɡaʁ",
-     "pt": "a estação"
+     "pt": "a estação",
+     "res": "la GAR",
+     "dica": "No fim, o “r” quase some: só um raspar leve na garganta."
     },
     {
      "id": "la-rue",
      "fr": "la rue",
      "ipa": "la ʁy",
-     "pt": "a rua"
+     "pt": "a rua",
+     "res": "la RU",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "a-gauche",
      "fr": "à gauche",
      "ipa": "a ɡoʃ",
-     "pt": "à esquerda"
+     "pt": "à esquerda",
+     "res": "a GÔCH",
+     "dica": "O “ch” soa como em “chá”."
     },
     {
      "id": "a-droite",
      "fr": "à droite",
      "ipa": "a dʁwat",
-     "pt": "à direita"
+     "pt": "à direita",
+     "res": "a DRUAT",
+     "dica": "O “r” fica no fundo da garganta, sem vibrar a língua."
     },
     {
      "id": "tout-droit",
      "fr": "tout droit",
      "ipa": "tu dʁwa",
-     "pt": "em frente"
+     "pt": "em frente",
+     "res": "tu DRUA",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "pres-d-ici",
      "fr": "près d'ici",
      "ipa": "pʁɛ di.si",
-     "pt": "perto daqui"
+     "pt": "perto daqui",
+     "res": "pré di-SI",
+     "dica": "O “r” fica no fundo da garganta, sem vibrar a língua."
     },
     {
      "id": "loin",
      "fr": "loin",
      "ipa": "lwɛ̃",
-     "pt": "longe"
+     "pt": "longe",
+     "res": "LUẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "le-metro",
      "fr": "le métro",
      "ipa": "lə me.tʁo",
-     "pt": "o metrô"
+     "pt": "o metrô",
+     "res": "lê mê-TRÔ",
+     "dica": "O “r” fica no fundo da garganta, sem vibrar a língua."
     },
     {
      "id": "le-bus",
      "fr": "le bus",
      "ipa": "lə bys",
-     "pt": "o ônibus"
+     "pt": "o ônibus",
+     "res": "lê BUS",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "un-taxi",
      "fr": "un taxi",
      "ipa": "œ̃ tak.si",
-     "pt": "um táxi"
+     "pt": "um táxi",
+     "res": "ũ tac-SI",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "l-aeroport",
      "fr": "l'aéroport",
      "ipa": "la.e.ʁɔ.pɔʁ",
-     "pt": "o aeroporto"
+     "pt": "o aeroporto",
+     "res": "la-ê-ró-PÓR",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "un-billet",
      "fr": "un billet",
      "ipa": "œ̃ bi.jɛ",
-     "pt": "uma passagem"
+     "pt": "uma passagem",
+     "res": "ũ bi-IÉ",
+     "dica": "O “ll” soa “i” e o “t” final é mudo: “bi-iê”."
     }
    ]
   },
@@ -494,73 +642,97 @@
      "id": "aujourd-hui",
      "fr": "aujourd'hui",
      "ipa": "o.ʒuʁ.dɥi",
-     "pt": "hoje"
+     "pt": "hoje",
+     "res": "ô-jur-DUI",
+     "dica": "Lembre do “u” francês no fim: “jur-dui”."
     },
     {
      "id": "demain",
      "fr": "demain",
      "ipa": "də.mɛ̃",
-     "pt": "amanhã"
+     "pt": "amanhã",
+     "res": "dê-MẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "hier",
      "fr": "hier",
      "ipa": "jɛʁ",
-     "pt": "ontem"
+     "pt": "ontem",
+     "res": "IÉR",
+     "dica": "Soa “iér”; o “h” é mudo."
     },
     {
      "id": "maintenant",
      "fr": "maintenant",
      "ipa": "mɛ̃t.nɑ̃",
-     "pt": "agora"
+     "pt": "agora",
+     "res": "mẽt-NÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "le-matin",
      "fr": "le matin",
      "ipa": "lə ma.tɛ̃",
-     "pt": "a manhã"
+     "pt": "a manhã",
+     "res": "lê ma-TẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "le-soir",
      "fr": "le soir",
      "ipa": "lə swaʁ",
-     "pt": "o fim do dia · a noite"
+     "pt": "o fim do dia · a noite",
+     "res": "lê SUAR",
+     "dica": "No fim, o “r” quase some: só um raspar leve na garganta."
     },
     {
      "id": "lundi",
      "fr": "lundi",
      "ipa": "lœ̃.di",
-     "pt": "segunda-feira"
+     "pt": "segunda-feira",
+     "res": "lũ-DI",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "samedi",
      "fr": "samedi",
      "ipa": "sam.di",
-     "pt": "sábado"
+     "pt": "sábado",
+     "res": "sam-DI",
+     "dica": "A força vai na última sílaba: sam-DI."
     },
     {
      "id": "dimanche",
      "fr": "dimanche",
      "ipa": "di.mɑ̃ʃ",
-     "pt": "domingo"
+     "pt": "domingo",
+     "res": "di-MÃCH",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "quelle-heure-est-il",
      "fr": "quelle heure est-il",
      "ipa": "kɛl œʁ ɛ.til",
-     "pt": "que horas são"
+     "pt": "que horas são",
+     "res": "quél ér é-TIL",
+     "dica": "O “h” é mudo; ligue as palavras: “quél-ér-é-til”."
     },
     {
      "id": "il-est-midi",
      "fr": "il est midi",
      "ipa": "i lɛ mi.di",
-     "pt": "é meio-dia"
+     "pt": "é meio-dia",
+     "res": "i lé mi-DI",
+     "dica": "A força vai na última sílaba: i lé mi-DI."
     },
     {
      "id": "a-quelle-heure",
      "fr": "à quelle heure",
      "ipa": "a kɛl œʁ",
-     "pt": "a que horas"
+     "pt": "a que horas",
+     "res": "a quél ÉR",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     }
    ]
   },
@@ -572,67 +744,89 @@
      "id": "c-est-combien",
      "fr": "c'est combien",
      "ipa": "sɛ kɔ̃.bjɛ̃",
-     "pt": "quanto custa"
+     "pt": "quanto custa",
+     "res": "sé cõ-BIẼ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "trop-cher",
      "fr": "trop cher",
      "ipa": "tʁo ʃɛʁ",
-     "pt": "caro demais"
+     "pt": "caro demais",
+     "res": "trô CHÉR",
+     "dica": "O “ch” soa como em “chá”."
     },
     {
      "id": "je-regarde-seulement",
      "fr": "je regarde seulement",
      "ipa": "ʒə ʁə.ɡaʁd sœl.mɑ̃",
-     "pt": "só estou olhando"
+     "pt": "só estou olhando",
+     "res": "jê rê-gard sél-MÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "je-prends-ca",
      "fr": "je prends ça",
      "ipa": "ʒə pʁɑ̃ sa",
-     "pt": "vou levar isto"
+     "pt": "vou levar isto",
+     "res": "jê prã SA",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "par-carte",
      "fr": "par carte",
      "ipa": "paʁ kaʁt",
-     "pt": "com cartão"
+     "pt": "com cartão",
+     "res": "par CART",
+     "dica": "O “r” fica no fundo da garganta, sem vibrar a língua."
     },
     {
      "id": "en-especes",
      "fr": "en espèces",
      "ipa": "ɑ̃ nɛs.pɛs",
-     "pt": "em dinheiro"
+     "pt": "em dinheiro",
+     "res": "ã nés-PÉS",
+     "dica": "Ligue: “ã-nés-péss”; o “s” final se pronuncia."
     },
     {
      "id": "une-chambre",
      "fr": "une chambre",
      "ipa": "yn ʃɑ̃bʁ",
-     "pt": "um quarto"
+     "pt": "um quarto",
+     "res": "un CHÃBR",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "la-cle",
      "fr": "la clé",
      "ipa": "la kle",
-     "pt": "a chave"
+     "pt": "a chave",
+     "res": "la CLÊ",
+     "dica": "A força vai na última sílaba: la CLÊ."
     },
     {
      "id": "j-ai-une-reservation",
      "fr": "j'ai une réservation",
      "ipa": "ʒe yn ʁe.zɛʁ.va.sjɔ̃",
-     "pt": "tenho uma reserva"
+     "pt": "tenho uma reserva",
+     "res": "jê un rê-zér-va-SIÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "le-wifi",
      "fr": "le wifi",
      "ipa": "lə wi.fi",
-     "pt": "o wi-fi"
+     "pt": "o wi-fi",
+     "res": "lê ui-FI",
+     "dica": "Em francês o “w” soa “u”: “ui-fi”."
     },
     {
      "id": "pour-une-nuit",
      "fr": "pour une nuit",
      "ipa": "puʁ yn nɥi",
-     "pt": "por uma noite"
+     "pt": "por uma noite",
+     "res": "pur un NUI",
+     "dica": "Diga o “u” francês (lábios em bico) e deslize rápido para “i”."
     }
    ]
   },
@@ -644,61 +838,81 @@
      "id": "a-l-aide",
      "fr": "à l'aide",
      "ipa": "a lɛd",
-     "pt": "socorro"
+     "pt": "socorro",
+     "res": "a LÉD",
+     "dica": "Soa “a léd”; o “l” é leve e o “d” final se pronuncia."
     },
     {
      "id": "j-ai-besoin-d-aide",
      "fr": "j'ai besoin d'aide",
      "ipa": "ʒe bə.zwɛ̃ dɛd",
-     "pt": "preciso de ajuda"
+     "pt": "preciso de ajuda",
+     "res": "jê bê-zuẽ DÉD",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "parlez-plus-lentement",
      "fr": "parlez plus lentement",
      "ipa": "paʁ.le ply lɑ̃t.mɑ̃",
-     "pt": "fale mais devagar"
+     "pt": "fale mais devagar",
+     "res": "par-lê plu lãt-MÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "repetez-s-il-vous-plait",
      "fr": "répétez, s'il vous plaît",
      "ipa": "ʁe.pe.te sil vu plɛ",
-     "pt": "repita, por favor"
+     "pt": "repita, por favor",
+     "res": "rê-pê-tê sil vu PLÉ",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "je-suis-perdu",
      "fr": "je suis perdu",
      "ipa": "ʒə sɥi pɛʁ.dy",
-     "pt": "estou perdido"
+     "pt": "estou perdido",
+     "res": "jê sui pér-DU",
+     "dica": "Diga o “u” francês (lábios em bico) e deslize rápido para “i”."
     },
     {
      "id": "un-medecin",
      "fr": "un médecin",
      "ipa": "œ̃ med.sɛ̃",
-     "pt": "um médico"
+     "pt": "um médico",
+     "res": "ũ mêd-SẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "la-pharmacie",
      "fr": "la pharmacie",
      "ipa": "la faʁ.ma.si",
-     "pt": "a farmácia"
+     "pt": "a farmácia",
+     "res": "la far-ma-SI",
+     "dica": "O “r” fica no fundo da garganta, sem vibrar a língua."
     },
     {
      "id": "j-ai-mal-a-la-tete",
      "fr": "j'ai mal à la tête",
      "ipa": "ʒe mal a la tɛt",
-     "pt": "estou com dor de cabeça"
+     "pt": "estou com dor de cabeça",
+     "res": "jê mal a la TÉT",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "appelez-la-police",
      "fr": "appelez la police",
      "ipa": "a.ple la pɔ.lis",
-     "pt": "chame a polícia"
+     "pt": "chame a polícia",
+     "res": "a-plê la pó-LIS",
+     "dica": "A força vai na última sílaba: a-plê la pó-LIS."
     },
     {
      "id": "je-suis-malade",
      "fr": "je suis malade",
      "ipa": "ʒə sɥi ma.lad",
-     "pt": "estou doente"
+     "pt": "estou doente",
+     "res": "jê sui ma-LAD",
+     "dica": "Diga o “u” francês (lábios em bico) e deslize rápido para “i”."
     }
    ]
   },
@@ -710,73 +924,97 @@
      "id": "je-veux",
      "fr": "je veux",
      "ipa": "ʒə vø",
-     "pt": "eu quero"
+     "pt": "eu quero",
+     "res": "jê VÊ",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     },
     {
      "id": "je-peux",
      "fr": "je peux",
      "ipa": "ʒə pø",
-     "pt": "eu posso"
+     "pt": "eu posso",
+     "res": "jê PÊ",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     },
     {
      "id": "je-sais",
      "fr": "je sais",
      "ipa": "ʒə sɛ",
-     "pt": "eu sei"
+     "pt": "eu sei",
+     "res": "jê SÉ",
+     "dica": "A letra final “s” não se pronuncia."
     },
     {
      "id": "je-ne-sais-pas",
      "fr": "je ne sais pas",
      "ipa": "ʒə nə sɛ pa",
-     "pt": "não sei"
+     "pt": "não sei",
+     "res": "jê nê sé PA",
+     "dica": "Falado rápido, vira “jê-nê-sé-pa”; o “s” de “pas” é mudo."
     },
     {
      "id": "j-ai",
      "fr": "j'ai",
      "ipa": "ʒe",
-     "pt": "eu tenho"
+     "pt": "eu tenho",
+     "res": "JÊ",
+     "dica": "Soa só “jê”, curto."
     },
     {
      "id": "je-suis",
      "fr": "je suis",
      "ipa": "ʒə sɥi",
-     "pt": "eu sou · estou"
+     "pt": "eu sou · estou",
+     "res": "jê SUI",
+     "dica": "O “ui” soa “ui” numa sílaba só: “sui”."
     },
     {
      "id": "je-vais",
      "fr": "je vais",
      "ipa": "ʒə vɛ",
-     "pt": "eu vou"
+     "pt": "eu vou",
+     "res": "jê VÉ",
+     "dica": "A letra final “s” não se pronuncia."
     },
     {
      "id": "j-aime",
      "fr": "j'aime",
      "ipa": "ʒɛm",
-     "pt": "eu gosto"
+     "pt": "eu gosto",
+     "res": "JÉM",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "je-comprends",
      "fr": "je comprends",
      "ipa": "ʒə kɔ̃.pʁɑ̃",
-     "pt": "eu entendo"
+     "pt": "eu entendo",
+     "res": "jê cõ-PRÃ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "je-parle",
      "fr": "je parle",
      "ipa": "ʒə paʁl",
-     "pt": "eu falo"
+     "pt": "eu falo",
+     "res": "jê PARL",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "je-viens-du-bresil",
      "fr": "je viens du Brésil",
      "ipa": "ʒə vjɛ̃ dy bʁe.zil",
-     "pt": "venho do Brasil"
+     "pt": "venho do Brasil",
+     "res": "jê viẽ du brê-ZIL",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "parlez-vous-anglais",
      "fr": "parlez-vous anglais",
      "ipa": "paʁ.le vu ɑ̃.ɡlɛ",
-     "pt": "o senhor fala inglês"
+     "pt": "o senhor fala inglês",
+     "res": "par-lê vu ã-GLÉ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     }
    ]
   },
@@ -788,73 +1026,97 @@
      "id": "qui",
      "fr": "qui",
      "ipa": "ki",
-     "pt": "quem"
+     "pt": "quem",
+     "res": "QUI",
+     "dica": "Uma sílaba só: curta e firme."
     },
     {
      "id": "quoi",
      "fr": "quoi",
      "ipa": "kwa",
-     "pt": "o quê"
+     "pt": "o quê",
+     "res": "CUA",
+     "dica": "Uma sílaba só: curta e firme."
     },
     {
      "id": "quand",
      "fr": "quand",
      "ipa": "kɑ̃",
-     "pt": "quando"
+     "pt": "quando",
+     "res": "CÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "pourquoi",
      "fr": "pourquoi",
      "ipa": "puʁ.kwa",
-     "pt": "por quê"
+     "pt": "por quê",
+     "res": "pur-CUA",
+     "dica": "O “r” fica no fundo da garganta, sem vibrar a língua."
     },
     {
      "id": "comment",
      "fr": "comment",
      "ipa": "kɔ.mɑ̃",
-     "pt": "como"
+     "pt": "como",
+     "res": "có-MÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "qu-est-ce-que-c-est",
      "fr": "qu'est-ce que c'est",
      "ipa": "kɛs kə sɛ",
-     "pt": "o que é isto"
+     "pt": "o que é isto",
+     "res": "qués quê SÉ",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "comment-ca-s-ecrit",
      "fr": "comment ça s'écrit",
      "ipa": "kɔ.mɑ̃ sa se.kʁi",
-     "pt": "como se escreve"
+     "pt": "como se escreve",
+     "res": "có-mã sa sê-CRI",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "qu-est-ce-que-vous-voulez",
      "fr": "qu'est-ce que vous voulez",
      "ipa": "kɛs kə vu vu.le",
-     "pt": "o que o senhor deseja"
+     "pt": "o que o senhor deseja",
+     "res": "qués quê vu vu-LÊ",
+     "dica": "A letra final “z” não se pronuncia."
     },
     {
      "id": "quel-est-votre-nom",
      "fr": "quel est votre nom",
      "ipa": "kɛl ɛ vɔtʁ nɔ̃",
-     "pt": "qual é o seu nome"
+     "pt": "qual é o seu nome",
+     "res": "quél é vótr NÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "vous-avez",
      "fr": "vous avez",
      "ipa": "vu za.ve",
-     "pt": "o senhor tem"
+     "pt": "o senhor tem",
+     "res": "vu za-VÊ",
+     "dica": "Ligue as palavras: o “s” de “vous” vira “z”: “vu-za-vê”."
     },
     {
      "id": "y-a-t-il",
      "fr": "y a-t-il",
      "ipa": "ja.til",
-     "pt": "há"
+     "pt": "há",
+     "res": "ia-TIL",
+     "dica": "A força vai na última sílaba: ia-TIL."
     },
     {
      "id": "c-est-loin",
      "fr": "c'est loin",
      "ipa": "sɛ lwɛ̃",
-     "pt": "é longe"
+     "pt": "é longe",
+     "res": "sé LUẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     }
    ]
   },
@@ -866,85 +1128,113 @@
      "id": "rouge",
      "fr": "rouge",
      "ipa": "ʁuʒ",
-     "pt": "vermelho"
+     "pt": "vermelho",
+     "res": "RUJ",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "bleu",
      "fr": "bleu",
      "ipa": "blø",
-     "pt": "azul"
+     "pt": "azul",
+     "res": "BLÊ",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     },
     {
      "id": "vert",
      "fr": "vert",
      "ipa": "vɛʁ",
-     "pt": "verde"
+     "pt": "verde",
+     "res": "VÉR",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "jaune",
      "fr": "jaune",
      "ipa": "ʒon",
-     "pt": "amarelo"
+     "pt": "amarelo",
+     "res": "JÔN",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "blanc",
      "fr": "blanc",
      "ipa": "blɑ̃",
-     "pt": "branco"
+     "pt": "branco",
+     "res": "BLÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "noir",
      "fr": "noir",
      "ipa": "nwaʁ",
-     "pt": "preto"
+     "pt": "preto",
+     "res": "NUAR",
+     "dica": "No fim, o “r” quase some: só um raspar leve na garganta."
     },
     {
      "id": "grand",
      "fr": "grand",
      "ipa": "ɡʁɑ̃",
-     "pt": "grande"
+     "pt": "grande",
+     "res": "GRÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "petit",
      "fr": "petit",
      "ipa": "pə.ti",
-     "pt": "pequeno"
+     "pt": "pequeno",
+     "res": "pê-TI",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "beau",
      "fr": "beau",
      "ipa": "bo",
-     "pt": "bonito"
+     "pt": "bonito",
+     "res": "BÔ",
+     "dica": "Uma sílaba só: curta e firme."
     },
     {
      "id": "bon",
      "fr": "bon",
      "ipa": "bɔ̃",
-     "pt": "bom"
+     "pt": "bom",
+     "res": "BÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "chaud",
      "fr": "chaud",
      "ipa": "ʃo",
-     "pt": "quente"
+     "pt": "quente",
+     "res": "CHÔ",
+     "dica": "A letra final “d” não se pronuncia."
     },
     {
      "id": "froid",
      "fr": "froid",
      "ipa": "fʁwa",
-     "pt": "frio"
+     "pt": "frio",
+     "res": "FRUA",
+     "dica": "A letra final “d” não se pronuncia."
     },
     {
      "id": "nouveau",
      "fr": "nouveau",
      "ipa": "nu.vo",
-     "pt": "novo"
+     "pt": "novo",
+     "res": "nu-VÔ",
+     "dica": "A força vai na última sílaba: nu-VÔ."
     },
     {
      "id": "cher",
      "fr": "cher",
      "ipa": "ʃɛʁ",
-     "pt": "caro"
+     "pt": "caro",
+     "res": "CHÉR",
+     "dica": "O “ch” soa como em “chá”."
     }
    ]
   },
@@ -956,91 +1246,121 @@
      "id": "une-pomme",
      "fr": "une pomme",
      "ipa": "yn pɔm",
-     "pt": "uma maçã"
+     "pt": "uma maçã",
+     "res": "un PÓM",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "une-banane",
      "fr": "une banane",
      "ipa": "yn ba.nan",
-     "pt": "uma banana"
+     "pt": "uma banana",
+     "res": "un ba-NAN",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "une-orange",
      "fr": "une orange",
      "ipa": "yn ɔ.ʁɑ̃ʒ",
-     "pt": "uma laranja"
+     "pt": "uma laranja",
+     "res": "un ó-RÃJ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "du-lait",
      "fr": "du lait",
      "ipa": "dy lɛ",
-     "pt": "leite"
+     "pt": "leite",
+     "res": "du LÉ",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "du-the",
      "fr": "du thé",
      "ipa": "dy te",
-     "pt": "chá"
+     "pt": "chá",
+     "res": "du TÊ",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "du-jus",
      "fr": "du jus",
      "ipa": "dy ʒy",
-     "pt": "suco"
+     "pt": "suco",
+     "res": "du JU",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "de-la-biere",
      "fr": "de la bière",
      "ipa": "də la bjɛʁ",
-     "pt": "cerveja"
+     "pt": "cerveja",
+     "res": "dê la BIÉR",
+     "dica": "No fim, o “r” quase some: só um raspar leve na garganta."
     },
     {
      "id": "un-uf",
      "fr": "un œuf",
      "ipa": "œ̃ nœf",
-     "pt": "um ovo"
+     "pt": "um ovo",
+     "res": "ũ NÉF",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "le-riz",
      "fr": "le riz",
      "ipa": "lə ʁi",
-     "pt": "o arroz"
+     "pt": "o arroz",
+     "res": "lê RI",
+     "dica": "A letra final “z” não se pronuncia."
     },
     {
      "id": "la-viande",
      "fr": "la viande",
      "ipa": "la vjɑ̃d",
-     "pt": "a carne"
+     "pt": "a carne",
+     "res": "la VIÃD",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "le-beurre",
      "fr": "le beurre",
      "ipa": "lə bœʁ",
-     "pt": "a manteiga"
+     "pt": "a manteiga",
+     "res": "lê BÉR",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     },
     {
      "id": "le-sucre",
      "fr": "le sucre",
      "ipa": "lə sykʁ",
-     "pt": "o açúcar"
+     "pt": "o açúcar",
+     "res": "lê SUCR",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "une-glace",
      "fr": "une glace",
      "ipa": "yn ɡlas",
-     "pt": "um sorvete"
+     "pt": "um sorvete",
+     "res": "un GLAS",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "j-ai-faim",
      "fr": "j'ai faim",
      "ipa": "ʒe fɛ̃",
-     "pt": "estou com fome"
+     "pt": "estou com fome",
+     "res": "jê FẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "j-ai-soif",
      "fr": "j'ai soif",
      "ipa": "ʒe swaf",
-     "pt": "estou com sede"
+     "pt": "estou com sede",
+     "res": "jê SUAF",
+     "dica": "O “j” soa como em “já”."
     }
    ]
   },
@@ -1052,67 +1372,89 @@
      "id": "la-banque",
      "fr": "la banque",
      "ipa": "la bɑ̃k",
-     "pt": "o banco"
+     "pt": "o banco",
+     "res": "la BÃC",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "la-poste",
      "fr": "la poste",
      "ipa": "la pɔst",
-     "pt": "o correio"
+     "pt": "o correio",
+     "res": "la PÓST",
+     "dica": "A força vai na última sílaba: la PÓST."
     },
     {
      "id": "le-musee",
      "fr": "le musée",
      "ipa": "lə my.ze",
-     "pt": "o museu"
+     "pt": "o museu",
+     "res": "lê mu-ZÊ",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "l-hopital",
      "fr": "l'hôpital",
      "ipa": "lo.pi.tal",
-     "pt": "o hospital"
+     "pt": "o hospital",
+     "res": "lô-pi-TAL",
+     "dica": "A força vai na última sílaba: lô-pi-TAL."
     },
     {
      "id": "le-supermarche",
      "fr": "le supermarché",
      "ipa": "lə sy.pɛʁ.maʁ.ʃe",
-     "pt": "o supermercado"
+     "pt": "o supermercado",
+     "res": "lê su-pér-mar-CHÊ",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "la-plage",
      "fr": "la plage",
      "ipa": "la plaʒ",
-     "pt": "a praia"
+     "pt": "a praia",
+     "res": "la PLAJ",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "le-parc",
      "fr": "le parc",
      "ipa": "lə paʁk",
-     "pt": "o parque"
+     "pt": "o parque",
+     "res": "lê PARC",
+     "dica": "O “r” fica no fundo da garganta, sem vibrar a língua."
     },
     {
      "id": "l-eglise",
      "fr": "l'église",
      "ipa": "le.ɡliz",
-     "pt": "a igreja"
+     "pt": "a igreja",
+     "res": "lê-GLIZ",
+     "dica": "A força vai na última sílaba: lê-GLIZ."
     },
     {
      "id": "un-plan",
      "fr": "un plan",
      "ipa": "œ̃ plɑ̃",
-     "pt": "um mapa"
+     "pt": "um mapa",
+     "res": "ũ PLÃ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "la-ville",
      "fr": "la ville",
      "ipa": "la vil",
-     "pt": "a cidade"
+     "pt": "a cidade",
+     "res": "la VIL",
+     "dica": "A força vai na última sílaba: la VIL."
     },
     {
      "id": "le-pont",
      "fr": "le pont",
      "ipa": "lə pɔ̃",
-     "pt": "a ponte"
+     "pt": "a ponte",
+     "res": "lê PÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     }
    ]
   },
@@ -1124,73 +1466,97 @@
      "id": "il-fait-beau",
      "fr": "il fait beau",
      "ipa": "il fɛ bo",
-     "pt": "está bom tempo"
+     "pt": "está bom tempo",
+     "res": "il fé BÔ",
+     "dica": "A força vai na última sílaba: il fé BÔ."
     },
     {
      "id": "il-pleut",
      "fr": "il pleut",
      "ipa": "il plø",
-     "pt": "está chovendo"
+     "pt": "está chovendo",
+     "res": "il PLÊ",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     },
     {
      "id": "il-fait-chaud",
      "fr": "il fait chaud",
      "ipa": "il fɛ ʃo",
-     "pt": "está calor"
+     "pt": "está calor",
+     "res": "il fé CHÔ",
+     "dica": "A letra final “d” não se pronuncia."
     },
     {
      "id": "il-fait-froid",
      "fr": "il fait froid",
      "ipa": "il fɛ fʁwa",
-     "pt": "está frio"
+     "pt": "está frio",
+     "res": "il fé FRUA",
+     "dica": "A letra final “d” não se pronuncia."
     },
     {
      "id": "j-ai-chaud",
      "fr": "j'ai chaud",
      "ipa": "ʒe ʃo",
-     "pt": "estou com calor"
+     "pt": "estou com calor",
+     "res": "jê CHÔ",
+     "dica": "A letra final “d” não se pronuncia."
     },
     {
      "id": "j-ai-froid",
      "fr": "j'ai froid",
      "ipa": "ʒe fʁwa",
-     "pt": "estou com frio"
+     "pt": "estou com frio",
+     "res": "jê FRUA",
+     "dica": "A letra final “d” não se pronuncia."
     },
     {
      "id": "je-suis-fatigue",
      "fr": "je suis fatigué",
      "ipa": "ʒə sɥi fa.ti.ɡe",
-     "pt": "estou cansado"
+     "pt": "estou cansado",
+     "res": "jê sui fa-ti-GUÊ",
+     "dica": "Diga o “u” francês (lábios em bico) e deslize rápido para “i”."
     },
     {
      "id": "je-suis-content",
      "fr": "je suis content",
      "ipa": "ʒə sɥi kɔ̃.tɑ̃",
-     "pt": "estou contente"
+     "pt": "estou contente",
+     "res": "jê sui cõ-TÃ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "je-travaille",
      "fr": "je travaille",
      "ipa": "ʒə tʁa.vaj",
-     "pt": "eu trabalho"
+     "pt": "eu trabalho",
+     "res": "jê tra-VAI",
+     "dica": "O “j” soa como em “já”."
     },
     {
      "id": "je-rentre-a-la-maison",
      "fr": "je rentre à la maison",
      "ipa": "ʒə ʁɑ̃tʁ a la mɛ.zɔ̃",
-     "pt": "volto para casa"
+     "pt": "volto para casa",
+     "res": "jê rãtr a la mé-ZÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "bonne-nuit",
      "fr": "bonne nuit",
      "ipa": "bɔn nɥi",
-     "pt": "boa noite (ao dormir)"
+     "pt": "boa noite (ao dormir)",
+     "res": "bón NUI",
+     "dica": "Diga o “u” francês (lábios em bico) e deslize rápido para “i”."
     },
     {
      "id": "bonne-journee",
      "fr": "bonne journée",
      "ipa": "bɔn ʒuʁ.ne",
-     "pt": "bom dia (ao se despedir)"
+     "pt": "bom dia (ao se despedir)",
+     "res": "bón jur-NÊ",
+     "dica": "O “j” soa como em “já”."
     }
    ]
   },
@@ -1202,79 +1568,105 @@
      "id": "enchante",
      "fr": "enchanté",
      "ipa": "ɑ̃.ʃɑ̃.te",
-     "pt": "prazer"
+     "pt": "prazer",
+     "res": "ã-chã-TÊ",
+     "dica": "O “an/en” é nasal e aberto, sem “n” no fim."
     },
     {
      "id": "d-accord",
      "fr": "d'accord",
      "ipa": "da.kɔʁ",
-     "pt": "combinado"
+     "pt": "combinado",
+     "res": "da-CÓR",
+     "dica": "A letra final “d” não se pronuncia."
     },
     {
      "id": "bien-sur",
      "fr": "bien sûr",
      "ipa": "bjɛ̃ syʁ",
-     "pt": "claro"
+     "pt": "claro",
+     "res": "biẽ SUR",
+     "dica": "Nasal em “bien”; o “û” é o “u” francês (lábios em bico)."
     },
     {
      "id": "peut-etre",
      "fr": "peut-être",
      "ipa": "pø.tɛtʁ",
-     "pt": "talvez"
+     "pt": "talvez",
+     "res": "pê-TÉTR",
+     "dica": "“Pê-tétr”: lábios arredondados no “eu”."
     },
     {
      "id": "s-il-te-plait",
      "fr": "s'il te plaît",
      "ipa": "sil tə plɛ",
-     "pt": "por favor (informal)"
+     "pt": "por favor (informal)",
+     "res": "sil tê PLÉ",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "ca-va",
      "fr": "ça va",
      "ipa": "sa va",
-     "pt": "tudo bem?"
+     "pt": "tudo bem?",
+     "res": "sa VA",
+     "dica": "A força vai na última sílaba: sa VA."
     },
     {
      "id": "ca-va-bien",
      "fr": "ça va bien",
      "ipa": "sa va bjɛ̃",
-     "pt": "vou bem"
+     "pt": "vou bem",
+     "res": "sa va BIẼ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "et-vous",
      "fr": "et vous",
      "ipa": "e vu",
-     "pt": "e o senhor?"
+     "pt": "e o senhor?",
+     "res": "ê VU",
+     "dica": "A letra final “s” não se pronuncia."
     },
     {
      "id": "je-suis-desole",
      "fr": "je suis désolé",
      "ipa": "ʒə sɥi de.zɔ.le",
-     "pt": "sinto muito"
+     "pt": "sinto muito",
+     "res": "jê sui dê-zó-LÊ",
+     "dica": "Diga o “u” francês (lábios em bico) e deslize rápido para “i”."
     },
     {
      "id": "pas-de-probleme",
      "fr": "pas de problème",
      "ipa": "pa də pʁɔ.blɛm",
-     "pt": "sem problema"
+     "pt": "sem problema",
+     "res": "pa dê pró-BLÉM",
+     "dica": "O “s” de “pas” é mudo: “pa-dê-pro-blém”."
     },
     {
      "id": "a-bientot",
      "fr": "à bientôt",
      "ipa": "a bjɛ̃.to",
-     "pt": "até logo"
+     "pt": "até logo",
+     "res": "a biẽ-TÔ",
+     "dica": "O “in/ain” é nasal, parecido com “ẽ”, sem “n” no fim."
     },
     {
      "id": "bon-voyage",
      "fr": "bon voyage",
      "ipa": "bɔ̃ vwa.jaʒ",
-     "pt": "boa viagem"
+     "pt": "boa viagem",
+     "res": "bõ vua-IAJ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "felicitations",
      "fr": "félicitations",
      "ipa": "fe.li.si.ta.sjɔ̃",
-     "pt": "parabéns"
+     "pt": "parabéns",
+     "res": "fê-li-si-ta-SIÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     }
    ]
   },
@@ -1286,73 +1678,97 @@
      "id": "la-maison",
      "fr": "la maison",
      "ipa": "la mɛ.zɔ̃",
-     "pt": "a casa"
+     "pt": "a casa",
+     "res": "la mé-ZÕ",
+     "dica": "O “on” é nasal: o ar sai pelo nariz, sem “n” no fim."
     },
     {
      "id": "la-porte",
      "fr": "la porte",
      "ipa": "la pɔʁt",
-     "pt": "a porta"
+     "pt": "a porta",
+     "res": "la PÓRT",
+     "dica": "O “r” fica no fundo da garganta, sem vibrar a língua."
     },
     {
      "id": "la-fenetre",
      "fr": "la fenêtre",
      "ipa": "la fə.nɛtʁ",
-     "pt": "a janela"
+     "pt": "a janela",
+     "res": "la fê-NÉTR",
+     "dica": "No fim, o “r” quase some: só um raspar leve na garganta."
     },
     {
      "id": "un-livre",
      "fr": "un livre",
      "ipa": "œ̃ livʁ",
-     "pt": "um livro"
+     "pt": "um livro",
+     "res": "ũ LIVR",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "un-telephone",
      "fr": "un téléphone",
      "ipa": "œ̃ te.le.fɔn",
-     "pt": "um telefone"
+     "pt": "um telefone",
+     "res": "ũ tê-lê-FÓN",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "un-sac",
      "fr": "un sac",
      "ipa": "œ̃ sak",
-     "pt": "uma bolsa"
+     "pt": "uma bolsa",
+     "res": "ũ SAC",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "les-cles",
      "fr": "les clés",
      "ipa": "le kle",
-     "pt": "as chaves"
+     "pt": "as chaves",
+     "res": "lê CLÊ",
+     "dica": "A letra final “s” não se pronuncia."
     },
     {
      "id": "le-passeport",
      "fr": "le passeport",
      "ipa": "lə pas.pɔʁ",
-     "pt": "o passaporte"
+     "pt": "o passaporte",
+     "res": "lê pas-PÓR",
+     "dica": "A letra final “t” não se pronuncia."
     },
     {
      "id": "une-valise",
      "fr": "une valise",
      "ipa": "yn va.liz",
-     "pt": "uma mala"
+     "pt": "uma mala",
+     "res": "un va-LIZ",
+     "dica": "O “u” francês: diga “i” com os lábios em bico."
     },
     {
      "id": "un-parapluie",
      "fr": "un parapluie",
      "ipa": "œ̃ pa.ʁa.plɥi",
-     "pt": "um guarda-chuva"
+     "pt": "um guarda-chuva",
+     "res": "ũ pa-ra-PLUI",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "un-stylo",
      "fr": "un stylo",
      "ipa": "œ̃ sti.lo",
-     "pt": "uma caneta"
+     "pt": "uma caneta",
+     "res": "ũ sti-LÔ",
+     "dica": "O “un” é nasal: um “ẽ” com lábios arredondados."
     },
     {
      "id": "l-ordinateur",
      "fr": "l'ordinateur",
      "ipa": "lɔʁ.di.na.tœʁ",
-     "pt": "o computador"
+     "pt": "o computador",
+     "res": "lór-di-na-TÉR",
+     "dica": "Diga “ê” com os lábios arredondados, como quem vai assobiar."
     }
    ]
   }

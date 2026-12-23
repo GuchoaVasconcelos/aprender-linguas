@@ -8,7 +8,8 @@ const ordem = dados.grupos.flatMap((g) => g.itens.map((i) => i.id));
 test('ids de itens são únicos e têm todos os campos', () => {
   assert.equal(new Set(ordem).size, ordem.length);
   for (const g of dados.grupos) for (const i of g.itens) {
-    assert.ok(i.fr && i.ipa && i.pt, i.id);
+    assert.ok(i.fr && i.ipa && i.pt && i.res && i.dica, i.id);
+    assert.ok(i.res !== i.res.toLowerCase(), i.id);
   }
 });
 

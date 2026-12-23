@@ -1,7 +1,7 @@
 import { answer, createSession, dueItems, situationAvailable } from './review.js';
 import { falaDisponivel, falar, ouvir } from './fala.js';
 import { progressOf, save, today } from './store.js';
-import { ICONE, crop, esc, pilulas } from './ui.js';
+import { ICONE, crop, esc, pilulas, respelada } from './ui.js';
 
 const TITULOS = { acerto: 'Muito bem', quase: 'Quase', erro: 'Ainda não' };
 
@@ -93,11 +93,13 @@ function telaPratica({ item, rotulo, nomeTopo, voltar, pil, conta, pcSrc, caixa 
         <div class="cartao-palavra">
           <div class="nova-lbl">${ICONE.semente}${rotulo}</div>
           <div class="palavra">${esc(item.fr)}</div>
+          <div class="resp">${respelada(item.res)}</div>
           <div class="ipa">/${esc(item.ipa)}/</div>
           <div class="hr"></div>
           <div class="trad">${esc(item.pt)}</div>
           <div class="botoes-linha"><button id="ouvir" class="secundario">${ICONE.som}Ouvir</button><button id="devagar" class="toggle" aria-pressed="false"><i></i>Devagar 0,7×</button></div>
         </div>
+        <div class="dica-pepin"><span class="pepin-cara" aria-hidden="true">P</span><p><b>Dica do Pepin</b>${esc(item.dica)}</p></div>
         <div id="resultado"></div>
       </div>
       ${caixa ? `<span class="selo-cena so-cel" style="position:absolute;left:50%;bottom:122px;transform:translateX(-50%)">${caixa}</span>` : ''}

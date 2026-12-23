@@ -142,6 +142,7 @@ export function objetivo(ctx, go) {
     html: `<div class="objetivo">
       <div class="obj-topo">
         <div class="linha"><a href="#/bem-vindo" style="display:flex">${ICONE.voltar.replace('<svg', '<svg style="width:24px;height:24px;stroke:#fff6ea;fill:none;stroke-width:2.6;stroke-linecap:round"')}</a><a href="#/" id="o-pular">Pular</a></div>
+        <div class="passos"><span>1 de 3</span><i class="atual"></i><i></i><i></i></div>
         <h1>O que você quer plantar primeiro?</h1>
         <p>Dá para trocar depois.</p>
         <div style="height:24px"></div>

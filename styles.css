@@ -283,3 +283,15 @@ body.sem-abas #abas{display:flex}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .chip{background:var(--lilas);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:700}
 .chip.falta{background:#f2d4cc}
+
+.resp{font-family:Fraunces,serif;font-weight:700;font-size:24px;color:var(--noite);margin:2px 0 2px;letter-spacing:.2px}
+.resp b{font-weight:800;color:var(--roxo);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-color:var(--ouro)}
+.resp i{font-style:normal;color:var(--suave);padding:0 1px}
+.dica-pepin{display:flex;gap:10px;align-items:flex-start;margin-top:14px;background:#fff6df;border:2px solid var(--noite-2);border-radius:18px;padding:10px 12px;box-shadow:0 3px 0 var(--noite-2)}
+.dica-pepin .pepin-cara{flex:none;width:34px;height:34px;border-radius:50%;background:#e8833a;color:#fff6ea;display:grid;place-items:center;font-family:Fraunces,serif;font-weight:800;font-size:18px;border:2px solid var(--noite-2)}
+.dica-pepin p{margin:0;font-weight:700;font-size:15px;line-height:1.35;color:var(--noite)}
+.dica-pepin p b{display:block;font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--roxo);margin-bottom:2px}
+.passos{display:flex;align-items:center;gap:6px;margin-top:14px}
+.passos span{font-weight:800;font-size:13px;color:#ece3f5;margin-right:4px}
+.passos i{width:28px;height:6px;border-radius:3px;background:#4d3b6b}
+.passos i.atual{background:var(--ouro)}
