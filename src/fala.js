@@ -6,13 +6,13 @@ export function falaDisponivel() {
   return Boolean(Recognition);
 }
 
-export function ouvir(texto, { devagar = false } = {}) {
+export function ouvir(texto, { devagar = false, velocidade = 1 } = {}) {
   return new Promise((resolve) => {
     if (!globalThis.speechSynthesis) return resolve();
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(texto);
     u.lang = 'fr-FR';
-    u.rate = devagar ? 0.7 : 1;
+    u.rate = devagar ? 0.7 : velocidade;
     const voz = speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith('fr'));
     if (voz) u.voice = voz;
     u.onend = resolve;

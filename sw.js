@@ -1,9 +1,9 @@
-const CACHE = 'pepin-v3';
+const CACHE = 'pepin-v4';
 const ARQUIVOS = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
-  'src/app.js', 'src/store.js', 'src/fala.js', 'src/match.js', 'src/review.js', 'src/views.js',
+  'src/app.js', 'src/conta.js', 'src/fala.js', 'src/indexar.js', 'src/lojas.js', 'src/match.js', 'src/review.js', 'src/store.js', 'src/telas-inicio.js', 'src/telas-pratica.js', 'src/ui.js',
   'data/conteudo.json',
-  'assets/aprender.svg', 'assets/conversas.svg', 'assets/festa.svg', 'assets/gravando.svg', 'assets/hero-pc.svg', 'assets/hero.svg', 'assets/icone.svg', 'assets/inicio.svg', 'assets/lojas.svg', 'assets/nada.svg', 'assets/padaria.svg', 'assets/pc-aprender.svg', 'assets/pc-inicio.svg', 'assets/pc-situacao.svg', 'assets/perfil.svg', 'assets/revisao.svg', 'assets/sem-internet.svg', 'assets/sem-microfone.svg'
+  'assets/aprender.svg', 'assets/conversas.svg', 'assets/entrar.svg', 'assets/fases-cel.svg', 'assets/festa.svg', 'assets/gravando.svg', 'assets/hero-pc.svg', 'assets/hero.svg', 'assets/icone.svg', 'assets/inicio.svg', 'assets/jardim.svg', 'assets/lojas.svg', 'assets/nada.svg', 'assets/padaria.svg', 'assets/pc-aprender.svg', 'assets/pc-inicio.svg', 'assets/pc-situacao.svg', 'assets/perfil.svg', 'assets/revisao-tras.svg', 'assets/revisao.svg', 'assets/sem-internet.svg', 'assets/sem-microfone.svg', 'assets/semana.svg', 'assets/sementes.svg', 'assets/fontes/fraunces-latin-700-normal.woff2', 'assets/fontes/fraunces-latin-800-normal.woff2', 'assets/fontes/nunito-latin-600-normal.woff2', 'assets/fontes/nunito-latin-700-normal.woff2', 'assets/fontes/nunito-latin-800-normal.woff2', 'assets/fontes/nunito-latin-900-normal.woff2'
 ];
 
 self.addEventListener('install', (e) => {
