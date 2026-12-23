@@ -24,6 +24,7 @@ a.card{display:block;text-decoration:none;color:inherit}
 .acoes{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom));display:flex;justify-content:center;pointer-events:none;z-index:5}
 .acoes>div{width:100%;max-width:520px;padding:12px 18px;display:flex;flex-direction:column;gap:10px;pointer-events:auto;background:linear-gradient(to top,var(--creme) 70%,transparent)}
 .par{display:flex;gap:10px}
+#botoes{display:flex;flex-direction:column;gap:10px}
 button,.botao{font:inherit;font-size:18px;font-weight:700;border:2px solid var(--noite-2);border-radius:16px;padding:15px 18px;background:var(--papel);color:var(--texto);box-shadow:0 4px 0 var(--noite-2);cursor:pointer;text-align:center;text-decoration:none;display:block;flex:1}
 button:active,.botao:active{transform:translateY(3px);box-shadow:0 1px 0 var(--noite-2)}
 .principal{background:var(--acao);color:#fff}
@@ -54,6 +55,26 @@ button[disabled]{opacity:.55}
 #abas a.ativa{color:var(--ouro)}
 .vazio{text-align:center;padding:30px 10px}
 .numero{font-size:36px;font-weight:800}
+.so-pc{display:none}
+.topo.so-cel{height:auto;aspect-ratio:354/284;object-fit:cover}
+.lista .card.trava{opacity:.6}
+.lojas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lojas>.card{grid-column:1/-1;margin:0}
+.loja{position:relative;display:block;text-decoration:none;color:var(--texto)}
+.loja.larga{grid-column:1/-1}
+.loja .arte{display:block;width:100%;height:auto}
+.rotulo-loja{position:absolute;left:8%;right:8%;bottom:13%;display:flex;flex-direction:column;gap:1px}
+.rotulo-loja b{font-size:15px;line-height:1.15}
+.rotulo-loja small{color:var(--suave);font-weight:700;font-size:12px}
+.loja:not(.larga) .rotulo-loja{bottom:19%}
+.loja.fechada{filter:saturate(.5) brightness(.97)}
+.loja.simples{border:2px solid var(--noite-2);border-radius:14px;padding:14px;background:var(--papel);box-shadow:0 4px 0 var(--noite-2);display:flex;flex-direction:column;gap:4px;justify-content:center}
+.loja.simples small{color:var(--verde);font-weight:700}
+.cena{display:block;width:100%;max-width:366px;margin:0 auto 10px;border-radius:14px}
+.arte-aprender{height:300px;object-position:center 88%}
+.arte-revisao{height:auto;max-height:280px;object-fit:contain;background:#c9b6dd}
+.topo.arte-nada,.topo.arte-padaria{height:auto;object-fit:cover}
+.lateral{display:none}
 @media (min-width:900px){
 body{background:var(--creme)}
 #app{max-width:none;padding-bottom:60px;padding-top:72px}
@@ -72,4 +93,15 @@ body{background:var(--creme)}
 .acoes>div{max-width:760px;margin:20px auto 0;padding:0 24px;background:none;flex-direction:row;align-items:stretch}
 .acoes>div>*{flex:1}
 .acoes .par{flex:2}
+.so-cel{display:none}
+.topo.so-pc{display:block;width:100%;height:auto}
+.arte-revisao{display:none}
+.lojas{grid-template-columns:repeat(4,1fr)}
+.loja.larga{grid-column:span 2}
+.duas{display:grid;grid-template-columns:minmax(0,50%) 1fr;align-items:start}
+.lateral{display:block;width:100%;height:auto;aspect-ratio:727/812}
+.duas .conteudo{max-width:640px}
+.duas .acoes>div{max-width:640px;margin:20px auto 0}
+.lista{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.lista .card{margin:0}
 }
