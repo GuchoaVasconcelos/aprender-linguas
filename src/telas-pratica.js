@@ -100,7 +100,7 @@ function telaPratica({ item, rotulo, nomeTopo, voltar, pil, conta, pcSrc, caixa 
         </div>
         <div id="resultado"></div>
       </div>
-      ${caixa ? `<span class="selo-cena so-cel" style="position:absolute;left:50%;bottom:18px;transform:translateX(-50%)">${caixa}</span>` : ''}
+      ${caixa ? `<span class="selo-cena so-cel" style="position:absolute;left:50%;bottom:122px;transform:translateX(-50%)">${caixa}</span>` : ''}
     </div>
     <div class="acoes"><div><div class="linha-btn" id="botoes"></div></div></div>`;
 }
@@ -206,10 +206,9 @@ export function regar(ctx, sub, go) {
     .join('');
   return {
     aba: 'regar',
-    acao: true,
     html: `<div class="cabeca" style="height:260px"><div class="in" style="padding:18px 20px"><span class="rotulo-ouro" style="letter-spacing:.04em">SESSÃO DE HOJE</span><h1 class="titulo-topo" style="font-size:34px;line-height:38px">${pend.length} muda${pend.length === 1 ? '' : 's'}<br>com sede</h1><p style="max-width:50%;font-weight:600;color:#ece3f5;margin:8px 0 0;position:relative;z-index:1">Errar faz parte. Veja o que faltou em cada uma.</p><img src="assets/revisao-tras.svg" alt="" style="position:absolute;right:0;bottom:0;width:100%;max-width:390px"></div></div>
-      <div class="conteudo" style="padding-top:0"><div class="papel" style="margin-top:-30px;background:#f6e8c8"><img class="frente" src="assets/revisao.svg" alt=""><div class="mudas" style="margin-top:-6px">${lista}</div>${pend.length > 3 ? `<p class="suave" style="font-weight:700;margin:6px 0">e mais ${pend.length - 3}…</p>` : ''}<div class="voltam">${ICONE.calendario}Voltam sozinhas amanhã se você errar de novo.</div></div></div>
-      <div class="acoes"><div><a class="botao principal" href="#/regar/sessao"><b>Regar agora</b><small>${pend.length} muda${pend.length === 1 ? '' : 's'} · uns ${minutos} minutos</small></a><a class="link-sub" href="#/" style="text-align:center">Deixar para amanhã</a></div></div>`,
+      <div class="conteudo" style="padding-top:0"><div class="papel" style="margin-top:-30px;background:#f6e8c8"><img class="frente" src="assets/revisao.svg" alt=""><div class="mudas" style="margin-top:-6px">${lista}</div>${pend.length > 3 ? `<p class="suave" style="font-weight:700;margin:6px 0">e mais ${pend.length - 3}…</p>` : ''}<div class="voltam">${ICONE.calendario}Voltam sozinhas amanhã se você errar de novo.</div></div><div style="margin-top:22px;display:flex;flex-direction:column;gap:6px"><a class="botao principal" href="#/regar/sessao"><b>Regar agora</b><small>${pend.length} muda${pend.length === 1 ? '' : 's'} · uns ${minutos} minutos</small></a><a class="link-sub" href="#/" style="text-align:center">Deixar para amanhã</a></div></div>
+      `,
     depois: (el) => {
       el.querySelectorAll('[data-ouvir]').forEach((b) => (b.onclick = () => ouvir(b.dataset.ouvir, opcoesAudio(ctx, false))));
     },

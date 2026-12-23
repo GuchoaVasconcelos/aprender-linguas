@@ -86,8 +86,8 @@ button[disabled]{opacity:.55}
 .ipa{font-size:20px;font-weight:700;color:var(--roxo)}
 .hr{height:0;border-top:1.5px solid var(--borda);margin:14px 0}
 .trad{font-family:Fraunces,serif;font-weight:800;font-size:20px}
-.pratica{background:var(--lilas);min-height:calc(100vh - 56px);position:relative}
-.pratica .fundo{display:block;width:100%;height:auto;position:absolute;left:0;bottom:0;pointer-events:none}
+.pratica{background:linear-gradient(to top,var(--creme) 104px,var(--lilas) 104px);min-height:calc(100vh - 56px);position:relative;padding-bottom:104px;overflow:hidden}
+.pratica .fundo{display:block;width:100%;height:auto;position:absolute;left:0;bottom:104px;pointer-events:none}
 .pratica .corpo{position:relative;padding:12px 16px 24px}
 .pratica .botoes-linha{display:flex;gap:10px;margin-top:14px}
 .barra-topo{background:var(--noite);color:#fff6ea;display:flex;align-items:center;gap:10px;padding:12px 14px;min-height:56px}
@@ -160,7 +160,7 @@ button[disabled]{opacity:.55}
 .semana{position:relative;margin:8px 4px 0}
 .semana img{display:block;width:100%;height:auto}
 .semana b.nv{position:absolute;transform:translate(-50%,0);width:22px;height:22px;border-radius:50%;background:#fffdf9;border:1.5px solid #4b2b1c;font-size:13px;display:flex;align-items:center;justify-content:center}
-.semana .dias{display:flex;justify-content:space-between;padding:0 6px;margin-top:-34px;position:relative;font-weight:800;font-size:15px;color:#4b2b1c}
+.semana .dias{display:flex;justify-content:space-between;padding:0 18px 0 14px;margin-top:-34px;position:relative;font-weight:800;font-size:15px;color:#4b2b1c}
 .cartao-link{display:flex;align-items:center;gap:12px;border:2px solid var(--noite-2);border-radius:22px;background:var(--papel);box-shadow:0 5px 0 var(--noite-2);padding:14px 16px;text-decoration:none}
 .cartao-link b{display:block;font-size:19px;font-weight:900}
 .cartao-link small{font-weight:800;color:var(--barro);font-size:15px}
@@ -271,7 +271,7 @@ body.sem-abas #abas{display:flex}
 .lateral{display:block;width:100%;height:auto;aspect-ratio:727/812}
 .duas .conteudo{max-width:640px}
 .duas .acoes>div{max-width:640px}
-.pratica{background:none;min-height:0}
+.pratica{background:none;min-height:0;padding-bottom:0;overflow:visible}
 .pratica .fundo{display:none}
 .pratica .corpo{max-width:640px;margin:0 auto;padding:24px}
 .barra-topo{display:none}

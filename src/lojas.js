@@ -2,15 +2,16 @@ import { learnedIds, situationAvailable } from './review.js';
 import { crop, esc } from './ui.js';
 
 export const LOJAS = {
-  'no-cafe': { x: 0, y: 0, w: 358, h: 155 },
+  'no-cafe': { x: 0, y: 0, w: 358, h: 155, compacto: { x: 70, y: 0, w: 197, h: 155 } },
   'na-padaria': { x: 0, y: 160, w: 175, h: 138 },
   'no-mercado': { x: 183, y: 160, w: 175, h: 138 },
   'na-estacao': { x: 0, y: 302, w: 175, h: 138, trava: true },
   'na-farmacia': { x: 183, y: 302, w: 175, h: 138, trava: true },
 };
 
-function arteLoja(a) {
-  return `<svg class="arte" viewBox="${a.x} ${a.y} ${a.w} ${a.h}"><image href="assets/lojas.svg" width="358" height="442"/></svg>`;
+function arteLoja(a, compacta) {
+  const v = compacta && a.compacto ? a.compacto : a;
+  return `<svg class="arte" viewBox="${v.x} ${v.y} ${v.w} ${v.h}"><image href="assets/lojas.svg" width="358" height="442"/></svg>`;
 }
 
 export function estadoSituacao(ctx, s) {
@@ -35,13 +36,13 @@ export function loja(ctx, s, compacta = false) {
   const rotulo = `<div class="rotulo-loja"><b>${esc(s.nome)}${livre ? rotuloEstado : ''}</b>${livre ? '' : `<small>${rotuloEstado}</small>`}</div>`;
   const classe = `loja${a.w > 300 && !compacta ? ' larga' : ''}${livre ? '' : ' fechada'}`;
   return livre
-    ? `<a class="${classe}" href="#/situacao/${s.id}">${arteLoja(a)}${rotulo}</a>`
-    : `<div class="${classe}">${arteLoja(a)}${rotulo}</div>`;
+    ? `<a class="${classe}" href="#/situacao/${s.id}">${arteLoja(a, compacta)}${rotulo}</a>`
+    : `<div class="${classe}">${arteLoja(a, compacta)}${rotulo}</div>`;
 }
 
 export function lojaRegar(pend) {
   const minutos = Math.max(1, Math.ceil(pend * 0.8));
-  const arte = crop('assets/pc-inicio.svg', 70, 580, 270, 200);
+  const arte = crop('assets/pc-inicio.svg', 70, 585, 245, 190);
   return `<a class="loja" href="#/regar">${arte}<div class="rotulo-loja"><b>Regar as mudas</b><small style="color:var(--barro)">${pend ? `${pend} com sede · ${minutos} min` : 'Nenhuma com sede'}</small></div></a>`;
 }
 

@@ -208,9 +208,9 @@ export function inicio(ctx) {
         </div>
         <div class="secao"><h2>Hoje na rua</h2><a href="#/conversas">Ver todas</a></div>
         <div class="lojas">${lojaRegar(pend)}${ruas}</div>
-        <div style="margin-top:22px">${cta}</div>
       </div>
-    </div>`,
+    </div>
+    <div class="acoes"><div>${cta}</div></div>`,
   };
 }
 
