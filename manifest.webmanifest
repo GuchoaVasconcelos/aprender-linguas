@@ -1,0 +1,13 @@
+{
+  "name": "Pepin · aprender francês",
+  "short_name": "Pepin",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2c1e45",
+  "theme_color": "#2c1e45",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "assets/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
