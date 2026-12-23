@@ -1,49 +1,1224 @@
 {
-  "grupos": [
-    {"id": "cumprimentos", "nome": "Cumprimentos", "itens": [
-      {"id": "bonjour", "fr": "bonjour", "ipa": "bɔ̃.ʒuʁ", "pt": "bom dia · olá"},
-      {"id": "bonsoir", "fr": "bonsoir", "ipa": "bɔ̃.swaʁ", "pt": "boa noite"},
-      {"id": "salut", "fr": "salut", "ipa": "sa.ly", "pt": "oi · tchau (informal)"},
-      {"id": "au-revoir", "fr": "au revoir", "ipa": "o ʁə.vwaʁ", "pt": "tchau"},
-      {"id": "a-demain", "fr": "à demain", "ipa": "a də.mɛ̃", "pt": "até amanhã"},
-      {"id": "merci", "fr": "merci", "ipa": "mɛʁ.si", "pt": "obrigado"},
-      {"id": "de-rien", "fr": "de rien", "ipa": "də ʁjɛ̃", "pt": "de nada"},
-      {"id": "sil-vous-plait", "fr": "s'il vous plaît", "ipa": "sil vu plɛ", "pt": "por favor"}
-    ]},
-    {"id": "basico", "nome": "O básico", "itens": [
-      {"id": "oui", "fr": "oui", "ipa": "wi", "pt": "sim"},
-      {"id": "non", "fr": "non", "ipa": "nɔ̃", "pt": "não"},
-      {"id": "pardon", "fr": "pardon", "ipa": "paʁ.dɔ̃", "pt": "desculpe"},
-      {"id": "excusez-moi", "fr": "excusez-moi", "ipa": "ɛk.sky.ze mwa", "pt": "com licença"},
-      {"id": "je-mappelle", "fr": "je m'appelle", "ipa": "ʒə ma.pɛl", "pt": "meu nome é"},
-      {"id": "comment-allez-vous", "fr": "comment allez-vous ?", "ipa": "kɔ.mɑ̃ ta.le vu", "pt": "como vai o senhor?"},
-      {"id": "tres-bien", "fr": "très bien", "ipa": "tʁɛ bjɛ̃", "pt": "muito bem"},
-      {"id": "je-ne-comprends-pas", "fr": "je ne comprends pas", "ipa": "ʒə nə kɔ̃.pʁɑ̃ pa", "pt": "não entendo"}
-    ]},
-    {"id": "padaria", "nome": "Na padaria", "itens": [
-      {"id": "je-voudrais", "fr": "je voudrais", "ipa": "ʒə vu.dʁɛ", "pt": "eu queria"},
-      {"id": "un-croissant", "fr": "un croissant", "ipa": "œ̃ kʁwa.sɑ̃", "pt": "um croissant"},
-      {"id": "une-baguette", "fr": "une baguette", "ipa": "yn ba.ɡɛt", "pt": "uma baguete"},
-      {"id": "un-cafe", "fr": "un café", "ipa": "œ̃ ka.fe", "pt": "um café"},
-      {"id": "combien", "fr": "combien ?", "ipa": "kɔ̃.bjɛ̃", "pt": "quanto?"},
-      {"id": "laddition", "fr": "l'addition", "ipa": "la.di.sjɔ̃", "pt": "a conta"}
-    ]}
-  ],
-  "situacoes": [
-    {"id": "na-padaria", "nome": "Na padaria", "itens": ["bonjour", "je-voudrais", "un-croissant", "sil-vous-plait", "merci", "au-revoir"],
-     "falas": [
-       {"quem": "padeira", "fr": "Bonjour ! Qu'est-ce que vous voulez ?", "pt": "Bom dia! O que o senhor deseja?"},
-       {"quem": "voce", "fr": "Bonjour, je voudrais un croissant, s'il vous plaît.", "pt": "Bom dia, eu queria um croissant, por favor."},
-       {"quem": "padeira", "fr": "Voilà. Autre chose ?", "pt": "Aqui está. Mais alguma coisa?"},
-       {"quem": "voce", "fr": "Non, merci. Au revoir !", "pt": "Não, obrigado. Tchau!"}
-     ]},
-    {"id": "no-cafe", "nome": "No café", "itens": ["bonsoir", "je-voudrais", "un-cafe", "sil-vous-plait", "combien", "laddition", "merci"],
-     "falas": [
-       {"quem": "garcom", "fr": "Bonsoir ! Vous désirez ?", "pt": "Boa noite! O que deseja?"},
-       {"quem": "voce", "fr": "Bonsoir, je voudrais un café, s'il vous plaît.", "pt": "Boa noite, eu queria um café, por favor."},
-       {"quem": "voce", "fr": "L'addition, s'il vous plaît. Combien ?", "pt": "A conta, por favor. Quanto?"},
-       {"quem": "garcom", "fr": "Deux euros.", "pt": "Dois euros."},
-       {"quem": "voce", "fr": "Merci !", "pt": "Obrigado!"}
-     ]}
-  ]
+ "grupos": [
+  {
+   "id": "cumprimentos",
+   "nome": "Cumprimentos",
+   "itens": [
+    {
+     "id": "bonjour",
+     "fr": "bonjour",
+     "ipa": "bɔ̃.ʒuʁ",
+     "pt": "bom dia · olá"
+    },
+    {
+     "id": "bonsoir",
+     "fr": "bonsoir",
+     "ipa": "bɔ̃.swaʁ",
+     "pt": "boa noite"
+    },
+    {
+     "id": "salut",
+     "fr": "salut",
+     "ipa": "sa.ly",
+     "pt": "oi · tchau (informal)"
+    },
+    {
+     "id": "au-revoir",
+     "fr": "au revoir",
+     "ipa": "o ʁə.vwaʁ",
+     "pt": "tchau"
+    },
+    {
+     "id": "a-demain",
+     "fr": "à demain",
+     "ipa": "a də.mɛ̃",
+     "pt": "até amanhã"
+    },
+    {
+     "id": "merci",
+     "fr": "merci",
+     "ipa": "mɛʁ.si",
+     "pt": "obrigado"
+    },
+    {
+     "id": "de-rien",
+     "fr": "de rien",
+     "ipa": "də ʁjɛ̃",
+     "pt": "de nada"
+    },
+    {
+     "id": "sil-vous-plait",
+     "fr": "s'il vous plaît",
+     "ipa": "sil vu plɛ",
+     "pt": "por favor"
+    }
+   ]
+  },
+  {
+   "id": "basico",
+   "nome": "O básico",
+   "itens": [
+    {
+     "id": "oui",
+     "fr": "oui",
+     "ipa": "wi",
+     "pt": "sim"
+    },
+    {
+     "id": "non",
+     "fr": "non",
+     "ipa": "nɔ̃",
+     "pt": "não"
+    },
+    {
+     "id": "pardon",
+     "fr": "pardon",
+     "ipa": "paʁ.dɔ̃",
+     "pt": "desculpe"
+    },
+    {
+     "id": "excusez-moi",
+     "fr": "excusez-moi",
+     "ipa": "ɛk.sky.ze mwa",
+     "pt": "com licença"
+    },
+    {
+     "id": "je-mappelle",
+     "fr": "je m'appelle",
+     "ipa": "ʒə ma.pɛl",
+     "pt": "meu nome é"
+    },
+    {
+     "id": "comment-allez-vous",
+     "fr": "comment allez-vous ?",
+     "ipa": "kɔ.mɑ̃ ta.le vu",
+     "pt": "como vai o senhor?"
+    },
+    {
+     "id": "tres-bien",
+     "fr": "très bien",
+     "ipa": "tʁɛ bjɛ̃",
+     "pt": "muito bem"
+    },
+    {
+     "id": "je-ne-comprends-pas",
+     "fr": "je ne comprends pas",
+     "ipa": "ʒə nə kɔ̃.pʁɑ̃ pa",
+     "pt": "não entendo"
+    }
+   ]
+  },
+  {
+   "id": "padaria",
+   "nome": "Na padaria",
+   "itens": [
+    {
+     "id": "je-voudrais",
+     "fr": "je voudrais",
+     "ipa": "ʒə vu.dʁɛ",
+     "pt": "eu queria"
+    },
+    {
+     "id": "un-croissant",
+     "fr": "un croissant",
+     "ipa": "œ̃ kʁwa.sɑ̃",
+     "pt": "um croissant"
+    },
+    {
+     "id": "une-baguette",
+     "fr": "une baguette",
+     "ipa": "yn ba.ɡɛt",
+     "pt": "uma baguete"
+    },
+    {
+     "id": "un-cafe",
+     "fr": "un café",
+     "ipa": "œ̃ ka.fe",
+     "pt": "um café"
+    },
+    {
+     "id": "combien",
+     "fr": "combien ?",
+     "ipa": "kɔ̃.bjɛ̃",
+     "pt": "quanto?"
+    },
+    {
+     "id": "laddition",
+     "fr": "l'addition",
+     "ipa": "la.di.sjɔ̃",
+     "pt": "a conta"
+    }
+   ]
+  },
+  {
+   "id": "numeros",
+   "nome": "Números",
+   "itens": [
+    {
+     "id": "un",
+     "fr": "un",
+     "ipa": "œ̃",
+     "pt": "um"
+    },
+    {
+     "id": "deux",
+     "fr": "deux",
+     "ipa": "dø",
+     "pt": "dois"
+    },
+    {
+     "id": "trois",
+     "fr": "trois",
+     "ipa": "tʁwa",
+     "pt": "três"
+    },
+    {
+     "id": "quatre",
+     "fr": "quatre",
+     "ipa": "katʁ",
+     "pt": "quatro"
+    },
+    {
+     "id": "cinq",
+     "fr": "cinq",
+     "ipa": "sɛ̃k",
+     "pt": "cinco"
+    },
+    {
+     "id": "six",
+     "fr": "six",
+     "ipa": "sis",
+     "pt": "seis"
+    },
+    {
+     "id": "sept",
+     "fr": "sept",
+     "ipa": "sɛt",
+     "pt": "sete"
+    },
+    {
+     "id": "huit",
+     "fr": "huit",
+     "ipa": "ɥit",
+     "pt": "oito"
+    },
+    {
+     "id": "neuf",
+     "fr": "neuf",
+     "ipa": "nœf",
+     "pt": "nove"
+    },
+    {
+     "id": "dix",
+     "fr": "dix",
+     "ipa": "dis",
+     "pt": "dez"
+    },
+    {
+     "id": "vingt",
+     "fr": "vingt",
+     "ipa": "vɛ̃",
+     "pt": "vinte"
+    },
+    {
+     "id": "cent",
+     "fr": "cent",
+     "ipa": "sɑ̃",
+     "pt": "cem"
+    }
+   ]
+  },
+  {
+   "id": "pessoas",
+   "nome": "Pessoas",
+   "itens": [
+    {
+     "id": "je",
+     "fr": "je",
+     "ipa": "ʒə",
+     "pt": "eu"
+    },
+    {
+     "id": "tu",
+     "fr": "tu",
+     "ipa": "ty",
+     "pt": "você (informal)"
+    },
+    {
+     "id": "vous",
+     "fr": "vous",
+     "ipa": "vu",
+     "pt": "o senhor · vocês"
+    },
+    {
+     "id": "il",
+     "fr": "il",
+     "ipa": "il",
+     "pt": "ele"
+    },
+    {
+     "id": "elle",
+     "fr": "elle",
+     "ipa": "ɛl",
+     "pt": "ela"
+    },
+    {
+     "id": "nous",
+     "fr": "nous",
+     "ipa": "nu",
+     "pt": "nós"
+    },
+    {
+     "id": "un-homme",
+     "fr": "un homme",
+     "ipa": "œ̃ nɔm",
+     "pt": "um homem"
+    },
+    {
+     "id": "une-femme",
+     "fr": "une femme",
+     "ipa": "yn fam",
+     "pt": "uma mulher"
+    },
+    {
+     "id": "un-ami",
+     "fr": "un ami",
+     "ipa": "œ̃ na.mi",
+     "pt": "um amigo"
+    },
+    {
+     "id": "la-famille",
+     "fr": "la famille",
+     "ipa": "la fa.mij",
+     "pt": "a família"
+    },
+    {
+     "id": "un-enfant",
+     "fr": "un enfant",
+     "ipa": "œ̃ nɑ̃.fɑ̃",
+     "pt": "uma criança"
+    },
+    {
+     "id": "monsieur",
+     "fr": "monsieur",
+     "ipa": "mə.sjø",
+     "pt": "senhor"
+    },
+    {
+     "id": "madame",
+     "fr": "madame",
+     "ipa": "ma.dam",
+     "pt": "senhora"
+    }
+   ]
+  },
+  {
+   "id": "restaurante",
+   "nome": "No restaurante",
+   "itens": [
+    {
+     "id": "une-table",
+     "fr": "une table",
+     "ipa": "yn tabl",
+     "pt": "uma mesa"
+    },
+    {
+     "id": "le-menu",
+     "fr": "le menu",
+     "ipa": "lə mə.ny",
+     "pt": "o cardápio"
+    },
+    {
+     "id": "de-l-eau",
+     "fr": "de l'eau",
+     "ipa": "də lo",
+     "pt": "água"
+    },
+    {
+     "id": "du-vin",
+     "fr": "du vin",
+     "ipa": "dy vɛ̃",
+     "pt": "vinho"
+    },
+    {
+     "id": "du-pain",
+     "fr": "du pain",
+     "ipa": "dy pɛ̃",
+     "pt": "pão"
+    },
+    {
+     "id": "le-fromage",
+     "fr": "le fromage",
+     "ipa": "lə fʁɔ.maʒ",
+     "pt": "o queijo"
+    },
+    {
+     "id": "le-poulet",
+     "fr": "le poulet",
+     "ipa": "lə pu.lɛ",
+     "pt": "o frango"
+    },
+    {
+     "id": "le-poisson",
+     "fr": "le poisson",
+     "ipa": "lə pwa.sɔ̃",
+     "pt": "o peixe"
+    },
+    {
+     "id": "la-soupe",
+     "fr": "la soupe",
+     "ipa": "la sup",
+     "pt": "a sopa"
+    },
+    {
+     "id": "la-salade",
+     "fr": "la salade",
+     "ipa": "la sa.lad",
+     "pt": "a salada"
+    },
+    {
+     "id": "le-dessert",
+     "fr": "le dessert",
+     "ipa": "lə de.sɛʁ",
+     "pt": "a sobremesa"
+    },
+    {
+     "id": "c-est-delicieux",
+     "fr": "c'est délicieux",
+     "ipa": "sɛ de.li.sjø",
+     "pt": "está delicioso"
+    },
+    {
+     "id": "je-suis-vegetarien",
+     "fr": "je suis végétarien",
+     "ipa": "ʒə sɥi ve.ʒe.ta.ʁjɛ̃",
+     "pt": "sou vegetariano"
+    },
+    {
+     "id": "bon-appetit",
+     "fr": "bon appétit",
+     "ipa": "bɔ̃ na.pe.ti",
+     "pt": "bom apetite"
+    }
+   ]
+  },
+  {
+   "id": "direcoes",
+   "nome": "Direções",
+   "itens": [
+    {
+     "id": "ou-est",
+     "fr": "où est",
+     "ipa": "u ɛ",
+     "pt": "onde fica"
+    },
+    {
+     "id": "la-gare",
+     "fr": "la gare",
+     "ipa": "la ɡaʁ",
+     "pt": "a estação"
+    },
+    {
+     "id": "la-rue",
+     "fr": "la rue",
+     "ipa": "la ʁy",
+     "pt": "a rua"
+    },
+    {
+     "id": "a-gauche",
+     "fr": "à gauche",
+     "ipa": "a ɡoʃ",
+     "pt": "à esquerda"
+    },
+    {
+     "id": "a-droite",
+     "fr": "à droite",
+     "ipa": "a dʁwat",
+     "pt": "à direita"
+    },
+    {
+     "id": "tout-droit",
+     "fr": "tout droit",
+     "ipa": "tu dʁwa",
+     "pt": "em frente"
+    },
+    {
+     "id": "pres-d-ici",
+     "fr": "près d'ici",
+     "ipa": "pʁɛ di.si",
+     "pt": "perto daqui"
+    },
+    {
+     "id": "loin",
+     "fr": "loin",
+     "ipa": "lwɛ̃",
+     "pt": "longe"
+    },
+    {
+     "id": "le-metro",
+     "fr": "le métro",
+     "ipa": "lə me.tʁo",
+     "pt": "o metrô"
+    },
+    {
+     "id": "le-bus",
+     "fr": "le bus",
+     "ipa": "lə bys",
+     "pt": "o ônibus"
+    },
+    {
+     "id": "un-taxi",
+     "fr": "un taxi",
+     "ipa": "œ̃ tak.si",
+     "pt": "um táxi"
+    },
+    {
+     "id": "l-aeroport",
+     "fr": "l'aéroport",
+     "ipa": "la.e.ʁɔ.pɔʁ",
+     "pt": "o aeroporto"
+    },
+    {
+     "id": "un-billet",
+     "fr": "un billet",
+     "ipa": "œ̃ bi.jɛ",
+     "pt": "uma passagem"
+    }
+   ]
+  },
+  {
+   "id": "tempo",
+   "nome": "Tempo e dias",
+   "itens": [
+    {
+     "id": "aujourd-hui",
+     "fr": "aujourd'hui",
+     "ipa": "o.ʒuʁ.dɥi",
+     "pt": "hoje"
+    },
+    {
+     "id": "demain",
+     "fr": "demain",
+     "ipa": "də.mɛ̃",
+     "pt": "amanhã"
+    },
+    {
+     "id": "hier",
+     "fr": "hier",
+     "ipa": "jɛʁ",
+     "pt": "ontem"
+    },
+    {
+     "id": "maintenant",
+     "fr": "maintenant",
+     "ipa": "mɛ̃t.nɑ̃",
+     "pt": "agora"
+    },
+    {
+     "id": "le-matin",
+     "fr": "le matin",
+     "ipa": "lə ma.tɛ̃",
+     "pt": "a manhã"
+    },
+    {
+     "id": "le-soir",
+     "fr": "le soir",
+     "ipa": "lə swaʁ",
+     "pt": "a noite (começo)"
+    },
+    {
+     "id": "lundi",
+     "fr": "lundi",
+     "ipa": "lœ̃.di",
+     "pt": "segunda-feira"
+    },
+    {
+     "id": "samedi",
+     "fr": "samedi",
+     "ipa": "sam.di",
+     "pt": "sábado"
+    },
+    {
+     "id": "dimanche",
+     "fr": "dimanche",
+     "ipa": "di.mɑ̃ʃ",
+     "pt": "domingo"
+    },
+    {
+     "id": "quelle-heure-est-il",
+     "fr": "quelle heure est-il",
+     "ipa": "kɛl œʁ ɛ.til",
+     "pt": "que horas são"
+    },
+    {
+     "id": "il-est-midi",
+     "fr": "il est midi",
+     "ipa": "i lɛ mi.di",
+     "pt": "é meio-dia"
+    },
+    {
+     "id": "a-quelle-heure",
+     "fr": "à quelle heure",
+     "ipa": "a kɛl œʁ",
+     "pt": "a que horas"
+    }
+   ]
+  },
+  {
+   "id": "compras",
+   "nome": "Compras e hotel",
+   "itens": [
+    {
+     "id": "c-est-combien",
+     "fr": "c'est combien",
+     "ipa": "sɛ kɔ̃.bjɛ̃",
+     "pt": "quanto custa"
+    },
+    {
+     "id": "trop-cher",
+     "fr": "trop cher",
+     "ipa": "tʁo ʃɛʁ",
+     "pt": "caro demais"
+    },
+    {
+     "id": "je-regarde-seulement",
+     "fr": "je regarde seulement",
+     "ipa": "ʒə ʁə.ɡaʁd sœl.mɑ̃",
+     "pt": "só estou olhando"
+    },
+    {
+     "id": "je-prends-ca",
+     "fr": "je prends ça",
+     "ipa": "ʒə pʁɑ̃ sa",
+     "pt": "vou levar isto"
+    },
+    {
+     "id": "par-carte",
+     "fr": "par carte",
+     "ipa": "paʁ kaʁt",
+     "pt": "com cartão"
+    },
+    {
+     "id": "en-especes",
+     "fr": "en espèces",
+     "ipa": "ɑ̃ nɛs.pɛs",
+     "pt": "em dinheiro"
+    },
+    {
+     "id": "une-chambre",
+     "fr": "une chambre",
+     "ipa": "yn ʃɑ̃bʁ",
+     "pt": "um quarto"
+    },
+    {
+     "id": "la-cle",
+     "fr": "la clé",
+     "ipa": "la kle",
+     "pt": "a chave"
+    },
+    {
+     "id": "j-ai-une-reservation",
+     "fr": "j'ai une réservation",
+     "ipa": "ʒe yn ʁe.zɛʁ.va.sjɔ̃",
+     "pt": "tenho uma reserva"
+    },
+    {
+     "id": "le-wifi",
+     "fr": "le wifi",
+     "ipa": "lə wi.fi",
+     "pt": "o wi-fi"
+    },
+    {
+     "id": "pour-une-nuit",
+     "fr": "pour une nuit",
+     "ipa": "puʁ yn nɥi",
+     "pt": "por uma noite"
+    }
+   ]
+  },
+  {
+   "id": "ajuda",
+   "nome": "Pedir ajuda",
+   "itens": [
+    {
+     "id": "a-l-aide",
+     "fr": "à l'aide",
+     "ipa": "a lɛd",
+     "pt": "socorro"
+    },
+    {
+     "id": "j-ai-besoin-d-aide",
+     "fr": "j'ai besoin d'aide",
+     "ipa": "ʒe bə.zwɛ̃ dɛd",
+     "pt": "preciso de ajuda"
+    },
+    {
+     "id": "parlez-plus-lentement",
+     "fr": "parlez plus lentement",
+     "ipa": "paʁ.le ply lɑ̃t.mɑ̃",
+     "pt": "fale mais devagar"
+    },
+    {
+     "id": "repetez-s-il-vous-plait",
+     "fr": "répétez, s'il vous plaît",
+     "ipa": "ʁe.pe.te sil vu plɛ",
+     "pt": "repita, por favor"
+    },
+    {
+     "id": "je-suis-perdu",
+     "fr": "je suis perdu",
+     "ipa": "ʒə sɥi pɛʁ.dy",
+     "pt": "estou perdido"
+    },
+    {
+     "id": "un-medecin",
+     "fr": "un médecin",
+     "ipa": "œ̃ med.sɛ̃",
+     "pt": "um médico"
+    },
+    {
+     "id": "la-pharmacie",
+     "fr": "la pharmacie",
+     "ipa": "la faʁ.ma.si",
+     "pt": "a farmácia"
+    },
+    {
+     "id": "j-ai-mal-a-la-tete",
+     "fr": "j'ai mal à la tête",
+     "ipa": "ʒe mal a la tɛt",
+     "pt": "estou com dor de cabeça"
+    },
+    {
+     "id": "appelez-la-police",
+     "fr": "appelez la police",
+     "ipa": "a.ple la pɔ.lis",
+     "pt": "chame a polícia"
+    },
+    {
+     "id": "je-suis-malade",
+     "fr": "je suis malade",
+     "ipa": "ʒə sɥi ma.lad",
+     "pt": "estou doente"
+    }
+   ]
+  },
+  {
+   "id": "verbos",
+   "nome": "Verbos úteis",
+   "itens": [
+    {
+     "id": "je-veux",
+     "fr": "je veux",
+     "ipa": "ʒə vø",
+     "pt": "eu quero"
+    },
+    {
+     "id": "je-peux",
+     "fr": "je peux",
+     "ipa": "ʒə pø",
+     "pt": "eu posso"
+    },
+    {
+     "id": "je-sais",
+     "fr": "je sais",
+     "ipa": "ʒə sɛ",
+     "pt": "eu sei"
+    },
+    {
+     "id": "je-ne-sais-pas",
+     "fr": "je ne sais pas",
+     "ipa": "ʒə nə sɛ pa",
+     "pt": "não sei"
+    },
+    {
+     "id": "j-ai",
+     "fr": "j'ai",
+     "ipa": "ʒe",
+     "pt": "eu tenho"
+    },
+    {
+     "id": "je-suis",
+     "fr": "je suis",
+     "ipa": "ʒə sɥi",
+     "pt": "eu sou · estou"
+    },
+    {
+     "id": "je-vais",
+     "fr": "je vais",
+     "ipa": "ʒə vɛ",
+     "pt": "eu vou"
+    },
+    {
+     "id": "j-aime",
+     "fr": "j'aime",
+     "ipa": "ʒɛm",
+     "pt": "eu gosto"
+    },
+    {
+     "id": "je-comprends",
+     "fr": "je comprends",
+     "ipa": "ʒə kɔ̃.pʁɑ̃",
+     "pt": "eu entendo"
+    },
+    {
+     "id": "je-parle",
+     "fr": "je parle",
+     "ipa": "ʒə paʁl",
+     "pt": "eu falo"
+    },
+    {
+     "id": "je-viens-du-bresil",
+     "fr": "je viens du Brésil",
+     "ipa": "ʒə vjɛ̃ dy bʁe.zil",
+     "pt": "venho do Brasil"
+    },
+    {
+     "id": "parlez-vous-anglais",
+     "fr": "parlez-vous anglais",
+     "ipa": "paʁ.le vu ɑ̃.ɡlɛ",
+     "pt": "o senhor fala inglês"
+    }
+   ]
+  }
+ ],
+ "situacoes": [
+  {
+   "id": "na-padaria",
+   "nome": "Na padaria",
+   "itens": [
+    "bonjour",
+    "je-voudrais",
+    "un-croissant",
+    "sil-vous-plait",
+    "merci",
+    "au-revoir"
+   ],
+   "falas": [
+    {
+     "quem": "padeira",
+     "fr": "Bonjour ! Qu'est-ce que vous voulez ?",
+     "pt": "Bom dia! O que o senhor deseja?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Bonjour, je voudrais un croissant, s'il vous plaît.",
+     "pt": "Bom dia, eu queria um croissant, por favor."
+    },
+    {
+     "quem": "padeira",
+     "fr": "Voilà. Autre chose ?",
+     "pt": "Aqui está. Mais alguma coisa?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Non, merci. Au revoir !",
+     "pt": "Não, obrigado. Tchau!"
+    }
+   ],
+   "apos": "padaria"
+  },
+  {
+   "id": "no-cafe",
+   "nome": "No café",
+   "itens": [
+    "bonsoir",
+    "je-voudrais",
+    "un-cafe",
+    "sil-vous-plait",
+    "combien",
+    "laddition",
+    "merci"
+   ],
+   "falas": [
+    {
+     "quem": "garcom",
+     "fr": "Bonsoir ! Vous désirez ?",
+     "pt": "Boa noite! O que deseja?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Bonsoir, je voudrais un café, s'il vous plaît.",
+     "pt": "Boa noite, eu queria um café, por favor."
+    },
+    {
+     "quem": "voce",
+     "fr": "L'addition, s'il vous plaît. Combien ?",
+     "pt": "A conta, por favor. Quanto?"
+    },
+    {
+     "quem": "garcom",
+     "fr": "Deux euros.",
+     "pt": "Dois euros."
+    },
+    {
+     "quem": "voce",
+     "fr": "Merci !",
+     "pt": "Obrigado!"
+    }
+   ],
+   "apos": "padaria"
+  },
+  {
+   "id": "na-estacao",
+   "nome": "Na estação",
+   "apos": "direcoes",
+   "itens": [
+    "bonjour",
+    "je-voudrais",
+    "un-billet",
+    "sil-vous-plait",
+    "combien",
+    "merci"
+   ],
+   "falas": [
+    {
+     "quem": "guiche",
+     "fr": "Bonjour ! Vous désirez ?",
+     "pt": "Bom dia! O que deseja?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Bonjour, je voudrais un billet, s'il vous plaît.",
+     "pt": "Bom dia, eu queria uma passagem, por favor."
+    },
+    {
+     "quem": "guiche",
+     "fr": "Voilà. C'est dix euros.",
+     "pt": "Aqui está. São dez euros."
+    },
+    {
+     "quem": "voce",
+     "fr": "Combien ?",
+     "pt": "Quanto?"
+    },
+    {
+     "quem": "guiche",
+     "fr": "Dix euros.",
+     "pt": "Dez euros."
+    },
+    {
+     "quem": "voce",
+     "fr": "Merci !",
+     "pt": "Obrigado!"
+    }
+   ]
+  },
+  {
+   "id": "no-restaurante",
+   "nome": "No restaurante",
+   "apos": "restaurante",
+   "itens": [
+    "bonsoir",
+    "une-table",
+    "je-voudrais",
+    "de-l-eau",
+    "sil-vous-plait",
+    "laddition",
+    "merci",
+    "bon-appetit"
+   ],
+   "falas": [
+    {
+     "quem": "garcom",
+     "fr": "Bonsoir ! Vous désirez ?",
+     "pt": "Boa noite! O que deseja?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Bonsoir, une table, s'il vous plaît.",
+     "pt": "Boa noite, uma mesa, por favor."
+    },
+    {
+     "quem": "garcom",
+     "fr": "Voilà. Bon appétit !",
+     "pt": "Aqui está. Bom apetite!"
+    },
+    {
+     "quem": "voce",
+     "fr": "Je voudrais de l'eau, s'il vous plaît.",
+     "pt": "Eu queria água, por favor."
+    },
+    {
+     "quem": "voce",
+     "fr": "L'addition, s'il vous plaît.",
+     "pt": "A conta, por favor."
+    },
+    {
+     "quem": "voce",
+     "fr": "Merci !",
+     "pt": "Obrigado!"
+    }
+   ]
+  },
+  {
+   "id": "onde-fica-a-gare",
+   "nome": "Onde fica a estação",
+   "apos": "direcoes",
+   "itens": [
+    "excusez-moi",
+    "ou-est",
+    "la-gare",
+    "tout-droit",
+    "a-gauche",
+    "merci"
+   ],
+   "falas": [
+    {
+     "quem": "voce",
+     "fr": "Excusez-moi, où est la gare ?",
+     "pt": "Com licença, onde fica a estação?"
+    },
+    {
+     "quem": "passante",
+     "fr": "Tout droit, puis à gauche.",
+     "pt": "Em frente, depois à esquerda."
+    },
+    {
+     "quem": "voce",
+     "fr": "Tout droit, puis à gauche. Merci !",
+     "pt": "Em frente, depois à esquerda. Obrigado!"
+    },
+    {
+     "quem": "passante",
+     "fr": "De rien.",
+     "pt": "De nada."
+    }
+   ]
+  },
+  {
+   "id": "no-hotel",
+   "nome": "No hotel",
+   "apos": "compras",
+   "itens": [
+    "bonsoir",
+    "j-ai-une-reservation",
+    "une-chambre",
+    "pour-une-nuit",
+    "oui",
+    "la-cle",
+    "le-wifi",
+    "sil-vous-plait",
+    "merci"
+   ],
+   "falas": [
+    {
+     "quem": "recepcao",
+     "fr": "Bonsoir !",
+     "pt": "Boa noite!"
+    },
+    {
+     "quem": "voce",
+     "fr": "Bonsoir, j'ai une réservation.",
+     "pt": "Boa noite, tenho uma reserva."
+    },
+    {
+     "quem": "recepcao",
+     "fr": "Une chambre pour une nuit ?",
+     "pt": "Um quarto por uma noite?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Oui, pour une nuit.",
+     "pt": "Sim, por uma noite."
+    },
+    {
+     "quem": "recepcao",
+     "fr": "Voilà la clé.",
+     "pt": "Aqui está a chave."
+    },
+    {
+     "quem": "voce",
+     "fr": "Le wifi, s'il vous plaît ?",
+     "pt": "O wi-fi, por favor?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Merci !",
+     "pt": "Obrigado!"
+    }
+   ]
+  },
+  {
+   "id": "fazendo-compras",
+   "nome": "Fazendo compras",
+   "apos": "compras",
+   "itens": [
+    "bonjour",
+    "je-regarde-seulement",
+    "c-est-combien",
+    "vingt",
+    "je-prends-ca",
+    "par-carte",
+    "merci"
+   ],
+   "falas": [
+    {
+     "quem": "vendedora",
+     "fr": "Bonjour !",
+     "pt": "Bom dia!"
+    },
+    {
+     "quem": "voce",
+     "fr": "Bonjour. Je regarde seulement.",
+     "pt": "Bom dia. Só estou olhando."
+    },
+    {
+     "quem": "voce",
+     "fr": "C'est combien ?",
+     "pt": "Quanto custa?"
+    },
+    {
+     "quem": "vendedora",
+     "fr": "Vingt euros.",
+     "pt": "Vinte euros."
+    },
+    {
+     "quem": "voce",
+     "fr": "Je prends ça. Par carte ?",
+     "pt": "Vou levar isto. Com cartão?"
+    },
+    {
+     "quem": "vendedora",
+     "fr": "Oui, bien sûr.",
+     "pt": "Sim, claro."
+    },
+    {
+     "quem": "voce",
+     "fr": "Merci !",
+     "pt": "Obrigado!"
+    }
+   ]
+  },
+  {
+   "id": "na-farmacia",
+   "nome": "Na farmácia",
+   "apos": "ajuda",
+   "itens": [
+    "bonjour",
+    "la-pharmacie",
+    "j-ai-mal-a-la-tete",
+    "c-est-combien",
+    "merci"
+   ],
+   "falas": [
+    {
+     "quem": "farmaceutica",
+     "fr": "Bonjour ! Je peux vous aider ?",
+     "pt": "Bom dia! Posso ajudar?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Bonjour, j'ai mal à la tête.",
+     "pt": "Bom dia, estou com dor de cabeça."
+    },
+    {
+     "quem": "farmaceutica",
+     "fr": "Voilà.",
+     "pt": "Aqui está."
+    },
+    {
+     "quem": "voce",
+     "fr": "C'est combien ?",
+     "pt": "Quanto custa?"
+    },
+    {
+     "quem": "farmaceutica",
+     "fr": "Cinq euros.",
+     "pt": "Cinco euros."
+    },
+    {
+     "quem": "voce",
+     "fr": "Merci !",
+     "pt": "Obrigado!"
+    }
+   ]
+  },
+  {
+   "id": "perdido-na-rua",
+   "nome": "Perdido na rua",
+   "apos": "ajuda",
+   "itens": [
+    "excusez-moi",
+    "je-suis-perdu",
+    "parlez-plus-lentement",
+    "repetez-s-il-vous-plait",
+    "ou-est",
+    "le-metro",
+    "merci"
+   ],
+   "falas": [
+    {
+     "quem": "voce",
+     "fr": "Excusez-moi, je suis perdu. Où est le métro ?",
+     "pt": "Com licença, estou perdido. Onde fica o metrô?"
+    },
+    {
+     "quem": "passante",
+     "fr": "Là-bas, à droite.",
+     "pt": "Ali, à direita."
+    },
+    {
+     "quem": "voce",
+     "fr": "Parlez plus lentement, s'il vous plaît.",
+     "pt": "Fale mais devagar, por favor."
+    },
+    {
+     "quem": "passante",
+     "fr": "Là-bas, à droite.",
+     "pt": "Ali, à direita."
+    },
+    {
+     "quem": "voce",
+     "fr": "Répétez, s'il vous plaît.",
+     "pt": "Repita, por favor."
+    },
+    {
+     "quem": "voce",
+     "fr": "Merci !",
+     "pt": "Obrigado!"
+    }
+   ]
+  },
+  {
+   "id": "se-apresentando",
+   "nome": "Se apresentando",
+   "apos": "verbos",
+   "itens": [
+    "bonjour",
+    "comment-allez-vous",
+    "tres-bien",
+    "merci",
+    "je-mappelle",
+    "je-viens-du-bresil",
+    "parlez-vous-anglais"
+   ],
+   "falas": [
+    {
+     "quem": "amiga",
+     "fr": "Bonjour ! Comment allez-vous ?",
+     "pt": "Bom dia! Como vai?"
+    },
+    {
+     "quem": "voce",
+     "fr": "Très bien, merci. Je m'appelle Lucas.",
+     "pt": "Muito bem, obrigado. Meu nome é Lucas."
+    },
+    {
+     "quem": "voce",
+     "fr": "Je viens du Brésil.",
+     "pt": "Venho do Brasil."
+    },
+    {
+     "quem": "amiga",
+     "fr": "Enchantée !",
+     "pt": "Prazer!"
+    },
+    {
+     "quem": "voce",
+     "fr": "Parlez-vous anglais ?",
+     "pt": "A senhora fala inglês?"
+    }
+   ]
+  }
+ ]
 }

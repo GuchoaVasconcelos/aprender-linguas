@@ -204,11 +204,12 @@ export function situacao(ctx, id, go) {
   if (!s || !situationAvailable(s, ctx.data.items)) {
     return { html: `<div class="conteudo vazio"><h1>Ainda não</h1><p class="suave">Aprenda os itens desta situação primeiro.</p></div><div class="acoes"><div><a class="botao principal" href="#/conversas">Voltar</a></div></div>`, aba: 'conversas' };
   }
-  const nomes = { padeira: 'Padeira', garcom: 'Garçom', voce: 'Você' };
+  const nomes = { garcom: 'Garçom', voce: 'Você', recepcao: 'Recepção', farmaceutica: 'Farmacêutica', guiche: 'Guichê' };
+  const nomeDe = (q) => nomes[q] ?? q.charAt(0).toUpperCase() + q.slice(1);
   const baloes = s.falas
     .map(
       (f, n) =>
-        `<div class="balao ${f.quem === 'voce' ? 'voce' : 'outro'}" data-n="${n}"><small>${nomes[f.quem] ?? esc(f.quem)}</small><b>${esc(f.fr)}</b><div class="pt">${esc(f.pt)}</div></div>`
+        `<div class="balao ${f.quem === 'voce' ? 'voce' : 'outro'}" data-n="${n}"><small>${esc(nomeDe(f.quem))}</small><b>${esc(f.fr)}</b><div class="pt">${esc(f.pt)}</div></div>`
     )
     .join('');
   return {

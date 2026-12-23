@@ -23,3 +23,12 @@ test('situações têm pelo menos uma fala sua e uma do outro', () => {
     assert.ok(s.falas.some((f) => f.quem !== 'voce'));
   }
 });
+
+test('situação só usa itens dos grupos até o grupo em que é liberada', () => {
+  const grupoDe = new Map(dados.grupos.flatMap((g, n) => g.itens.map((i) => [i.id, n])));
+  const posicao = new Map(dados.grupos.map((g, n) => [g.id, n]));
+  for (const s of dados.situacoes) {
+    assert.ok(posicao.has(s.apos), s.id);
+    for (const id of s.itens) assert.ok(grupoDe.get(id) <= posicao.get(s.apos), `${s.id}: ${id}`);
+  }
+});
