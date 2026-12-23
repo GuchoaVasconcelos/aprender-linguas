@@ -1,0 +1,49 @@
+{
+  "grupos": [
+    {"id": "cumprimentos", "nome": "Cumprimentos", "itens": [
+      {"id": "bonjour", "fr": "bonjour", "ipa": "bɔ̃.ʒuʁ", "pt": "bom dia · olá"},
+      {"id": "bonsoir", "fr": "bonsoir", "ipa": "bɔ̃.swaʁ", "pt": "boa noite"},
+      {"id": "salut", "fr": "salut", "ipa": "sa.ly", "pt": "oi · tchau (informal)"},
+      {"id": "au-revoir", "fr": "au revoir", "ipa": "o ʁə.vwaʁ", "pt": "tchau"},
+      {"id": "a-demain", "fr": "à demain", "ipa": "a də.mɛ̃", "pt": "até amanhã"},
+      {"id": "merci", "fr": "merci", "ipa": "mɛʁ.si", "pt": "obrigado"},
+      {"id": "de-rien", "fr": "de rien", "ipa": "də ʁjɛ̃", "pt": "de nada"},
+      {"id": "sil-vous-plait", "fr": "s'il vous plaît", "ipa": "sil vu plɛ", "pt": "por favor"}
+    ]},
+    {"id": "basico", "nome": "O básico", "itens": [
+      {"id": "oui", "fr": "oui", "ipa": "wi", "pt": "sim"},
+      {"id": "non", "fr": "non", "ipa": "nɔ̃", "pt": "não"},
+      {"id": "pardon", "fr": "pardon", "ipa": "paʁ.dɔ̃", "pt": "desculpe"},
+      {"id": "excusez-moi", "fr": "excusez-moi", "ipa": "ɛk.sky.ze mwa", "pt": "com licença"},
+      {"id": "je-mappelle", "fr": "je m'appelle", "ipa": "ʒə ma.pɛl", "pt": "meu nome é"},
+      {"id": "comment-allez-vous", "fr": "comment allez-vous ?", "ipa": "kɔ.mɑ̃ ta.le vu", "pt": "como vai o senhor?"},
+      {"id": "tres-bien", "fr": "très bien", "ipa": "tʁɛ bjɛ̃", "pt": "muito bem"},
+      {"id": "je-ne-comprends-pas", "fr": "je ne comprends pas", "ipa": "ʒə nə kɔ̃.pʁɑ̃ pa", "pt": "não entendo"}
+    ]},
+    {"id": "padaria", "nome": "Na padaria", "itens": [
+      {"id": "je-voudrais", "fr": "je voudrais", "ipa": "ʒə vu.dʁɛ", "pt": "eu queria"},
+      {"id": "un-croissant", "fr": "un croissant", "ipa": "œ̃ kʁwa.sɑ̃", "pt": "um croissant"},
+      {"id": "une-baguette", "fr": "une baguette", "ipa": "yn ba.ɡɛt", "pt": "uma baguete"},
+      {"id": "un-cafe", "fr": "un café", "ipa": "œ̃ ka.fe", "pt": "um café"},
+      {"id": "combien", "fr": "combien ?", "ipa": "kɔ̃.bjɛ̃", "pt": "quanto?"},
+      {"id": "laddition", "fr": "l'addition", "ipa": "la.di.sjɔ̃", "pt": "a conta"}
+    ]}
+  ],
+  "situacoes": [
+    {"id": "na-padaria", "nome": "Na padaria", "itens": ["bonjour", "je-voudrais", "un-croissant", "sil-vous-plait", "merci", "au-revoir"],
+     "falas": [
+       {"quem": "padeira", "fr": "Bonjour ! Qu'est-ce que vous voulez ?", "pt": "Bom dia! O que o senhor deseja?"},
+       {"quem": "voce", "fr": "Bonjour, je voudrais un croissant, s'il vous plaît.", "pt": "Bom dia, eu queria um croissant, por favor."},
+       {"quem": "padeira", "fr": "Voilà. Autre chose ?", "pt": "Aqui está. Mais alguma coisa?"},
+       {"quem": "voce", "fr": "Non, merci. Au revoir !", "pt": "Não, obrigado. Tchau!"}
+     ]},
+    {"id": "no-cafe", "nome": "No café", "itens": ["bonsoir", "je-voudrais", "un-cafe", "sil-vous-plait", "combien", "laddition", "merci"],
+     "falas": [
+       {"quem": "garcom", "fr": "Bonsoir ! Vous désirez ?", "pt": "Boa noite! O que deseja?"},
+       {"quem": "voce", "fr": "Bonsoir, je voudrais un café, s'il vous plaît.", "pt": "Boa noite, eu queria um café, por favor."},
+       {"quem": "voce", "fr": "L'addition, s'il vous plaît. Combien ?", "pt": "A conta, por favor. Quanto?"},
+       {"quem": "garcom", "fr": "Deux euros.", "pt": "Dois euros."},
+       {"quem": "voce", "fr": "Merci !", "pt": "Obrigado!"}
+     ]}
+  ]
+}

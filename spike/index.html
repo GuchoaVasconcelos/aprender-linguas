@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Teste de fala em francês</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:480px;margin:0 auto;padding:20px;background:#faf7ff;color:#241a3a}
+h1{font-size:20px}#alvo{font-size:32px;font-weight:700;margin:24px 0 8px}#ouvido{min-height:28px;color:#5b4b7a}
+button{font-size:18px;padding:14px 20px;border-radius:12px;border:0;background:#c8321f;color:#fff;margin:6px 6px 6px 0}
+button.sec{background:#4b2e83}#res{font-size:22px;margin:12px 0}.acerto{color:#17753a}.quase{color:#9a6a00}.erro{color:#b3261e}
+#total{margin-top:20px;font-size:16px}pre{white-space:pre-wrap;font-size:13px}
+</style></head><body>
+<h1>Teste de fala em francês</h1>
+<div id="info"></div>
+<div id="alvo"></div><div id="ouvido"></div><div id="res"></div>
+<button id="falar">Falar</button><button class="sec" id="ouvir">Ouvir</button><button class="sec" id="prox">Próxima</button>
+<div id="total"></div><pre id="log"></pre>
+<script>
+function normalize(text) {
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/œ/g, 'oe')
+    .replace(/æ/g, 'ae')
+    .replace(/[’'`]/g, ' ')
+    .replace(/[^a-z0-9 ]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function distance(a, b) {
+  const m = a.length;
+  const n = b.length;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const row = [i];
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + cost);
+    }
+    prev = row;
+  }
+  return prev[n];
+}
+
+function similarity(heard, expected) {
+  const a = normalize(heard);
+  const b = normalize(expected);
+  if (!a && !b) return 1;
+  const longest = Math.max(a.length, b.length);
+  return 1 - distance(a, b) / longest;
+}
+
+function judge(candidates, expected, options = {}) {
+  const hit = options.hit ?? 0.85;
+  const near = options.near ?? 0.6;
+  let best = { score: 0, heard: '' };
+  for (const heard of candidates) {
+    const score = similarity(heard, expected);
+    if (score > best.score) best = { score, heard };
+  }
+  const verdict = best.score >= hit ? 'acerto' : best.score >= near ? 'quase' : 'erro';
+  return { verdict, score: best.score, heard: best.heard };
+}
+
+const palavras=["bonjour", "bonsoir", "merci", "s'il vous plaît", "au revoir", "excusez-moi", "oui", "non", "de rien", "je m'appelle", "comment allez-vous ?", "très bien", "pardon", "l'addition, s'il vous plaît", "un croissant", "où est la gare ?", "je voudrais un café", "je ne comprends pas", "parlez-vous anglais ?", "à demain"];
+let i=0;const placar={acerto:0,quase:0,erro:0};const feitos=[];
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const $=id=>document.getElementById(id);
+$('info').textContent=SR?('Navegador: '+navigator.userAgent.slice(0,80)):'Este navegador não tem reconhecimento de voz.';
+function mostrar(){$('alvo').textContent=palavras[i];$('ouvido').textContent='';$('res').textContent='';$('res').className='';placarTxt()}
+function placarTxt(){const n=feitos.length;$('total').textContent='Feitas: '+n+'/'+palavras.length+' · acerto '+placar.acerto+' · quase '+placar.quase+' · erro '+placar.erro+(n?' · taxa de acerto '+Math.round(100*placar.acerto/n)+'%':'')}
+$('ouvir').onclick=()=>{const u=new SpeechSynthesisUtterance(palavras[i]);u.lang='fr-FR';speechSynthesis.cancel();speechSynthesis.speak(u)};
+$('prox').onclick=()=>{i=(i+1)%palavras.length;mostrar()};
+$('falar').onclick=()=>{
+ if(!SR)return;
+ const r=new SR();r.lang='fr-FR';r.maxAlternatives=5;r.interimResults=false;
+ const t0=performance.now();
+ $('ouvido').textContent='Ouvindo…';
+ r.onresult=e=>{
+  const alts=[...e.results[0]].map(a=>a.transcript);
+  const j=judge(alts,palavras[i]);
+  const ms=Math.round(performance.now()-t0);
+  placar[j.verdict]++;feitos.push({alvo:palavras[i],ouvido:j.heard,verdict:j.verdict,score:+j.score.toFixed(2),ms});
+  $('ouvido').textContent='Ouvi: '+alts.join(' | ');
+  $('res').textContent=j.verdict+' ('+Math.round(j.score*100)+'%)';$('res').className=j.verdict;
+  placarTxt();$('log').textContent=JSON.stringify(feitos,null,1);
+ };
+ r.onerror=e=>{$('ouvido').textContent='Erro: '+e.error};
+ r.onnomatch=()=>{$('ouvido').textContent='Não entendi nada'};
+ r.start();
+};
+mostrar();
+</script></body></html>
