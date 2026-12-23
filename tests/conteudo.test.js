@@ -8,7 +8,8 @@ const ordem = dados.grupos.flatMap((g) => g.itens.map((i) => i.id));
 test('ids de itens são únicos e têm todos os campos', () => {
   assert.equal(new Set(ordem).size, ordem.length);
   for (const g of dados.grupos) for (const i of g.itens) {
-    assert.ok(i.fr && i.ipa && i.pt, i.id);
+    assert.ok(i.fr && i.ipa && i.pt && i.res && i.dica, i.id);
+    assert.ok(i.res !== i.res.toLowerCase(), i.id);
   }
 });
 
@@ -21,5 +22,14 @@ test('situações têm pelo menos uma fala sua e uma do outro', () => {
   for (const s of dados.situacoes) {
     assert.ok(s.falas.some((f) => f.quem === 'voce'));
     assert.ok(s.falas.some((f) => f.quem !== 'voce'));
+  }
+});
+
+test('situação só usa itens dos grupos até o grupo em que é liberada', () => {
+  const grupoDe = new Map(dados.grupos.flatMap((g, n) => g.itens.map((i) => [i.id, n])));
+  const posicao = new Map(dados.grupos.map((g, n) => [g.id, n]));
+  for (const s of dados.situacoes) {
+    assert.ok(posicao.has(s.apos), s.id);
+    for (const id of s.itens) assert.ok(grupoDe.get(id) <= posicao.get(s.apos), `${s.id}: ${id}`);
   }
 });

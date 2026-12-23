@@ -48,10 +48,13 @@ export function createSession(state, today) {
       }
       return null;
     },
-    record(id, correct) {
-      state[id] = answer(state[id] ?? newProgress(), correct, today);
+    mark(id, correct) {
       if (correct) asked.add(id);
       else queue.push(id);
+    },
+    record(id, correct) {
+      state[id] = answer(state[id] ?? newProgress(), correct, today);
+      this.mark(id, correct);
       return state[id];
     },
     wasDone(id) {
