@@ -2155,7 +2155,7 @@
   {
    "id": "com-fome-na-rua",
    "nome": "Com fome na rua",
-   "apos": "comida",
+   "apos": "cidade",
    "itens": [
     "excusez-moi",
     "j-ai-faim",
