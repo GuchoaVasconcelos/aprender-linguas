@@ -1,8 +1,8 @@
-const CACHE = 'pepin-v1';
+const CACHE = 'pepin-v2';
 const ARQUIVOS = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'src/app.js', 'src/store.js', 'src/fala.js', 'src/match.js', 'src/review.js', 'src/views.js',
-  'data/conteudo.json', 'assets/hero.svg', 'assets/conversas.svg', 'assets/perfil.svg', 'assets/icone.svg'
+  'data/conteudo.json', 'assets/hero.svg', 'assets/hero-pc.svg', 'assets/conversas.svg', 'assets/perfil.svg', 'assets/icone.svg'
 ];
 
 self.addEventListener('install', (e) => {

@@ -54,3 +54,22 @@ button[disabled]{opacity:.55}
 #abas a.ativa{color:var(--ouro)}
 .vazio{text-align:center;padding:30px 10px}
 .numero{font-size:36px;font-weight:800}
+@media (min-width:900px){
+body{background:var(--creme)}
+#app{max-width:none;padding-bottom:60px;padding-top:72px}
+#abas{top:0;bottom:auto;height:72px;justify-content:flex-start;align-items:center;padding:0 max(40px,calc((100vw - 1040px)/2));gap:8px;background:var(--noite-2)}
+#abas::after{content:"";position:absolute;left:0;right:0;top:72px;height:16px;background:radial-gradient(circle at 15px 0,var(--creme) 13px,transparent 14px) 0 0/60px 16px,#2f8f86;z-index:11;pointer-events:none}
+#abas a{flex:none;max-width:none;display:flex;align-items:center;gap:8px;font-size:16px;padding:10px 18px;border-radius:12px}
+#abas a svg{display:inline;margin:0;width:22px;height:22px}
+#abas a.ativa{background:var(--noite);color:var(--ouro)}
+.topo{height:500px;object-position:center 75%}
+.topo.baixo{display:none}
+.conteudo{max-width:760px;margin:0 auto;padding:32px 24px 0}
+.conteudo.larga{max-width:1040px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grade .card{margin:0}
+.acoes{position:static;display:block;pointer-events:auto}
+.acoes>div{max-width:760px;margin:20px auto 0;padding:0 24px;background:none;flex-direction:row;align-items:stretch}
+.acoes>div>*{flex:1}
+.acoes .par{flex:2}
+}

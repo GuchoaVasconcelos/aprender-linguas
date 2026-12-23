@@ -37,16 +37,16 @@ export function inicio(ctx) {
   const livres = ctx.conteudo.situacoes.filter((s) => situationAvailable(s, ctx.data.items)).length;
   const grupo = novo ? ctx.conteudo.grupos.find((g) => g.id === ctx.itens.get(novo).grupo) : null;
   const html = `
-    <img class="topo" src="assets/hero.svg" alt="">
-    <div class="conteudo">
+    <picture><source media="(min-width:900px)" srcset="assets/hero-pc.svg"><img class="topo" src="assets/hero.svg" alt=""></picture>
+    <div class="conteudo larga">
       <h1>Bonjour !</h1>
-      <div class="card escuro">
+      <div class="grade"><div class="card escuro">
         <div class="rotulo suave">Dominados</div>
         <div class="numero">${dom} <span class="suave" style="font-size:20px">de ${total}</span></div>
         <div class="barra"><i style="width:${total ? (100 * dom) / total : 0}%"></i></div>
       </div>
       <a class="card" href="#/revisar"><div class="rotulo">Revisar hoje</div><div class="linha"><b style="font-size:20px">${pend ? pend + ' item(ns) para rever' : 'Nada para rever'}</b><span>›</span></div></a>
-      <a class="card" href="#/conversas"><div class="rotulo">Situações</div><div class="linha"><b style="font-size:20px">${livres} de ${ctx.conteudo.situacoes.length} liberadas</b><span>›</span></div></a>
+      <a class="card" href="#/conversas"><div class="rotulo">Situações</div><div class="linha"><b style="font-size:20px">${livres} de ${ctx.conteudo.situacoes.length} liberadas</b><span>›</span></div></a></div>
     </div>
     <div class="acoes"><div>${
       novo
